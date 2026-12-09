@@ -29,7 +29,8 @@ const Steps = require('../art/steps.js');
 
 const ROOT = join(__dirname, '..');
 const SEED = 20261209;
-const FIRST_MONDAY = '2026-12-14'; // daily puzzles start on the Monday after the game goes live
+const FIRST_MONDAY = '2026-12-07'; // the Monday of the launch week; rounds are laid out from here
+const LAUNCH_DAY = '2026-12-10'; // the first daily round (Mike moved it up from 2026-12-14); never change it once played
 const WEEKS = 4;
 const UNLIMITED_PER_LEVEL = 50;
 const LEVELS = ['early', 'big'];
@@ -546,12 +547,14 @@ function build() {
         label: LABEL[kind], moral: MORAL[kind], [level]: d });
     }
   }
+  // Rounds before launch day are laid out (so every later round and Unlimited stays the same) but not kept.
+  daily.splice(0, daily.findIndex((p) => Fables.dayNumber(p.date) >= Fables.dayNumber(LAUNCH_DAY)));
   const numbered = Fables.assignSerials(daily).map((p) => {
     const id = `teach-d-${String(p.serial).padStart(4, '0')}`;
     return { id, ...p, parts: p.parts.map((q, k) => ({ id: `${id}${'abcde'[k]}`, ...q })) };
   });
   const numberedU = Fables.assignSerials(unlimited).map((p) => ({ id: `teach-u-${String(p.serial).padStart(4, '0')}`, ...p }));
-  const bank = { game: 'TeachFables', seed: SEED, generator: 'build-bank.js v1', firstDay: FIRST_MONDAY, daily: numbered, unlimited: numberedU };
+  const bank = { game: 'TeachFables', seed: SEED, generator: 'build-bank.js v1', firstDay: LAUNCH_DAY, daily: numbered, unlimited: numberedU };
   const versioned = Fables.versionPuzzles(bank, committedBank());
   Fables.assertBank(versioned);
   const problems = allProblems(versioned);
@@ -583,7 +586,7 @@ function committedBank() {
   }
 }
 
-module.exports = { build, checkPuzzle, allProblems, learn, predicts, CONCEPTS, QUESTIONS, RULES, nextUnderLibrary, workingOrders, LEVELS, KINDS, EXTRA, WORD_LIMIT, MORAL, LABEL, FIRST_MONDAY };
+module.exports = { build, checkPuzzle, allProblems, learn, predicts, CONCEPTS, QUESTIONS, RULES, nextUnderLibrary, workingOrders, LEVELS, KINDS, EXTRA, WORD_LIMIT, MORAL, LABEL, FIRST_MONDAY, LAUNCH_DAY };
 
 if (require.main === module) {
   const bank = build();

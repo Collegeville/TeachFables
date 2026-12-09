@@ -3,1319 +3,17 @@ window.TEACHFABLES_BANK = {
  "game": "TeachFables",
  "seed": 20261209,
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-14",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "teach-d-0001",
-   "date": "2026-12-14",
-   "difficulty": 1,
-   "capstone": false,
-   "title": "Say it clearly",
-   "parts": [
-    {
-     "id": "teach-d-0001a",
-     "label": "Say it clearly",
-     "concept": "path",
-     "kind": "path",
-     "robot": 0,
-     "moral": "{R} does exactly what you say, so say it clearly.",
-     "early": {
-      "size": 4,
-      "start": [
-       0,
-       1
-      ],
-      "star": [
-       1,
-       3
-      ],
-      "rocks": [
-       [
-        3,
-        3
-       ]
-      ],
-      "fewest": false,
-      "best": 3,
-      "solution": [
-       "1",
-       "2",
-       "2"
-      ],
-      "say": "Help me get to the star! Tap the arrows, then tap Go.",
-      "ask": "Which way should {R} go?",
-      "why": "One way that works: right, down, down. {R} goes exactly where you say, one square for each arrow.",
-      "hint": "Count the squares to the star, and go around the rocks."
-     },
-     "big": {
-      "size": 5,
-      "start": [
-       0,
-       2
-      ],
-      "star": [
-       4,
-       3
-      ],
-      "rocks": [
-       [
-        0,
-        0
-       ],
-       [
-        1,
-        3
-       ],
-       [
-        3,
-        3
-       ],
-       [
-        4,
-        4
-       ],
-       [
-        2,
-        2
-       ],
-       [
-        3,
-        0
-       ]
-      ],
-      "fewest": true,
-      "best": 7,
-      "solution": [
-       "0",
-       "1",
-       "1",
-       "1",
-       "1",
-       "2",
-       "2"
-      ],
-      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
-      "ask": "What is the shortest way? It takes 7 steps.",
-      "why": "The shortest way is 7 steps, for example up, right, right, right, right, down, down. The rocks are in the way, so {R} has to go around.",
-      "hint": "Go around the rocks, and count every step. Any extra step is too many."
-     }
-    },
-    {
-     "id": "teach-d-0001b",
-     "label": "Say it clearly",
-     "concept": "path",
-     "kind": "path",
-     "robot": 1,
-     "moral": "{R} does exactly what you say, so say it clearly.",
-     "early": {
-      "size": 4,
-      "start": [
-       2,
-       3
-      ],
-      "star": [
-       1,
-       0
-      ],
-      "rocks": [
-       [
-        1,
-        2
-       ],
-       [
-        0,
-        1
-       ]
-      ],
-      "fewest": false,
-      "best": 4,
-      "solution": [
-       "0",
-       "0",
-       "0",
-       "3"
-      ],
-      "say": "Help me get to the star! Tap the arrows, then tap Go.",
-      "ask": "Which way should {R} go?",
-      "why": "One way that works: up, up, up, left. {R} goes exactly where you say, one square for each arrow.",
-      "hint": "Count the squares to the star, and go around the rocks."
-     },
-     "big": {
-      "size": 5,
-      "start": [
-       3,
-       0
-      ],
-      "star": [
-       3,
-       4
-      ],
-      "rocks": [
-       [
-        3,
-        1
-       ],
-       [
-        1,
-        3
-       ],
-       [
-        2,
-        4
-       ],
-       [
-        4,
-        3
-       ],
-       [
-        1,
-        1
-       ],
-       [
-        4,
-        2
-       ]
-      ],
-      "fewest": true,
-      "best": 6,
-      "solution": [
-       "3",
-       "2",
-       "2",
-       "1",
-       "2",
-       "2"
-      ],
-      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
-      "ask": "What is the shortest way? It takes 6 steps.",
-      "why": "The shortest way is 6 steps, for example left, down, down, right, down, down. The rocks are in the way, so {R} has to go around.",
-      "hint": "Go around the rocks, and count every step. Any extra step is too many."
-     }
-    },
-    {
-     "id": "teach-d-0001c",
-     "label": "Say it clearly",
-     "concept": "path",
-     "kind": "path",
-     "robot": 2,
-     "moral": "{R} does exactly what you say, so say it clearly.",
-     "early": {
-      "size": 4,
-      "start": [
-       1,
-       3
-      ],
-      "star": [
-       3,
-       1
-      ],
-      "rocks": [
-       [
-        1,
-        0
-       ]
-      ],
-      "fewest": false,
-      "best": 4,
-      "solution": [
-       "0",
-       "0",
-       "1",
-       "1"
-      ],
-      "say": "Help me get to the star! Tap the arrows, then tap Go.",
-      "ask": "Which way should {R} go?",
-      "why": "One way that works: up, up, right, right. {R} goes exactly where you say, one square for each arrow.",
-      "hint": "Count the squares to the star, and go around the rocks."
-     },
-     "big": {
-      "size": 5,
-      "start": [
-       0,
-       4
-      ],
-      "star": [
-       2,
-       4
-      ],
-      "rocks": [
-       [
-        1,
-        4
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        1,
-        3
-       ],
-       [
-        4,
-        4
-       ],
-       [
-        2,
-        1
-       ]
-      ],
-      "fewest": true,
-      "best": 6,
-      "solution": [
-       "0",
-       "0",
-       "1",
-       "1",
-       "2",
-       "2"
-      ],
-      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
-      "ask": "What is the shortest way? It takes 6 steps.",
-      "why": "The shortest way is 6 steps, for example up, up, right, right, down, down. The rocks are in the way, so {R} has to go around.",
-      "hint": "Go around the rocks, and count every step. Any extra step is too many."
-     }
-    }
-   ],
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "teach-d-0002",
-   "date": "2026-12-15",
-   "difficulty": 1.5,
-   "capstone": false,
-   "title": "Teach the robot",
-   "parts": [
-    {
-     "id": "teach-d-0002a",
-     "label": "Teach the robot",
-     "concept": "teach",
-     "kind": "teach",
-     "robot": 3,
-     "moral": "Robots learn from examples. Different examples teach them better.",
-     "early": {
-      "concept": "cat",
-      "sets": [
-       [
-        {
-         "kind": "cat",
-         "color": "black"
-        },
-        {
-         "kind": "cat",
-         "color": "white"
-        },
-        {
-         "kind": "cat",
-         "color": "gray"
-        }
-       ],
-       [
-        {
-         "kind": "cat",
-         "color": "black"
-        },
-        {
-         "kind": "rabbit",
-         "color": "brown"
-        },
-        {
-         "kind": "cat",
-         "color": "white"
-        }
-       ],
-       [
-        {
-         "kind": "cat",
-         "color": "brown"
-        },
-        {
-         "kind": "cat",
-         "color": "brown"
-        },
-        {
-         "kind": "cat",
-         "color": "brown"
-        }
-       ]
-      ],
-      "test": [
-       {
-        "kind": "rabbit",
-        "color": "white"
-       },
-       {
-        "kind": "dog",
-        "color": "gray"
-       },
-       {
-        "kind": "cat",
-        "color": "orange"
-       },
-       {
-        "kind": "ball",
-        "color": "blue"
-       }
-      ],
-      "answer": 0,
-      "kinds": [
-       "right",
-       "mixed",
-       "narrow"
-      ],
-      "sorts": [
-       [
-        false,
-        false,
-        true,
-        false
-       ],
-       [
-        true,
-        true,
-        true,
-        false
-       ],
-       [
-        false,
-        false,
-        false,
-        false
-       ]
-      ],
-      "truth": [
-       false,
-       false,
-       true,
-       false
-      ],
-      "lessons": [
-       "These cats are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
-       "This set has a brown rabbit in it, so {R} got mixed up and said yes to a white rabbit.",
-       "Every picture in this set is brown, so {R} thought that matters, and said no to an orange cat."
-      ],
-      "say": "I'm learning what a cat is. Which pictures should I learn from?",
-      "ask": "Pick the best set to teach {R}.",
-      "why": "Set 1 is best. Its cats are different in other ways, so {R} learned the one thing that matters.",
-      "hint": "Look for cats that are different from each other, and nothing that doesn't belong."
-     },
-     "big": {
-      "concept": "fruit",
-      "sets": [
-       [
-        {
-         "kind": "orange",
-         "color": "orange"
-        },
-        {
-         "kind": "orange",
-         "color": "orange"
-        },
-        {
-         "kind": "orange",
-         "color": "orange"
-        },
-        {
-         "kind": "orange",
-         "color": "orange"
-        }
-       ],
-       [
-        {
-         "kind": "dog",
-         "color": "gray"
-        },
-        {
-         "kind": "apple",
-         "color": "green"
-        },
-        {
-         "kind": "pear",
-         "color": "green"
-        },
-        {
-         "kind": "apple",
-         "color": "red"
-        }
-       ],
-       [
-        {
-         "kind": "banana",
-         "color": "yellow"
-        },
-        {
-         "kind": "apple",
-         "color": "red"
-        },
-        {
-         "kind": "pear",
-         "color": "green"
-        },
-        {
-         "kind": "apple",
-         "color": "green"
-        }
-       ]
-      ],
-      "test": [
-       {
-        "kind": "apple",
-        "color": "yellow"
-       },
-       {
-        "kind": "ball",
-        "color": "green"
-       },
-       {
-        "kind": "bird",
-        "color": "orange"
-       },
-       {
-        "kind": "hat",
-        "color": "green"
-       },
-       {
-        "kind": "butterfly",
-        "color": "orange"
-       },
-       {
-        "kind": "pear",
-        "color": "yellow"
-       }
-      ],
-      "answer": 2,
-      "kinds": [
-       "narrow",
-       "mixed",
-       "right"
-      ],
-      "sorts": [
-       [
-        false,
-        false,
-        false,
-        false,
-        false,
-        false
-       ],
-       [
-        true,
-        true,
-        false,
-        true,
-        false,
-        true
-       ],
-       [
-        true,
-        false,
-        false,
-        false,
-        false,
-        true
-       ]
-      ],
-      "truth": [
-       true,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "lessons": [
-       "Every picture in this set is orange, so {R} thought that matters, and said no to a yellow apple.",
-       "This set has a gray dog in it, so {R} got mixed up and said yes to a green ball.",
-       "These fruits are different from each other, so {R} learned what really matters. Every new picture was sorted right."
-      ],
-      "say": "I'm learning what a fruit is. Which pictures should I learn from?",
-      "ask": "Pick the best set to teach {R}.",
-      "why": "Set 3 is best. Its fruits are different in other ways, so {R} learned the one thing that matters.",
-      "hint": "Look for fruits that are different from each other, and nothing that doesn't belong."
-     }
-    },
-    {
-     "id": "teach-d-0002b",
-     "label": "Teach the robot",
-     "concept": "teach",
-     "kind": "teach",
-     "robot": 0,
-     "moral": "Robots learn from examples. Different examples teach them better.",
-     "early": {
-      "concept": "dog",
-      "sets": [
-       [
-        {
-         "kind": "dog",
-         "color": "gray"
-        },
-        {
-         "kind": "dog",
-         "color": "white"
-        },
-        {
-         "kind": "dog",
-         "color": "brown"
-        }
-       ],
-       [
-        {
-         "kind": "dog",
-         "color": "white"
-        },
-        {
-         "kind": "plane",
-         "color": "blue"
-        },
-        {
-         "kind": "dog",
-         "color": "brown"
-        }
-       ],
-       [
-        {
-         "kind": "dog",
-         "color": "yellow"
-        },
-        {
-         "kind": "dog",
-         "color": "yellow"
-        },
-        {
-         "kind": "dog",
-         "color": "yellow"
-        }
-       ]
-      ],
-      "test": [
-       {
-        "kind": "ball",
-        "color": "red"
-       },
-       {
-        "kind": "hat",
-        "color": "black"
-       },
-       {
-        "kind": "dog",
-        "color": "black"
-       },
-       {
-        "kind": "hat",
-        "color": "blue"
-       }
-      ],
-      "answer": 0,
-      "kinds": [
-       "right",
-       "mixed",
-       "narrow"
-      ],
-      "sorts": [
-       [
-        false,
-        false,
-        true,
-        false
-       ],
-       [
-        false,
-        true,
-        true,
-        true
-       ],
-       [
-        false,
-        false,
-        false,
-        false
-       ]
-      ],
-      "truth": [
-       false,
-       false,
-       true,
-       false
-      ],
-      "lessons": [
-       "These dogs are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
-       "This set has a blue toy plane in it, so {R} got mixed up and said yes to a black hat.",
-       "Every picture in this set is yellow, so {R} thought that matters, and said no to a black dog."
-      ],
-      "say": "I'm learning what a dog is. Which pictures should I learn from?",
-      "ask": "Pick the best set to teach {R}.",
-      "why": "Set 1 is best. Its dogs are different in other ways, so {R} learned the one thing that matters.",
-      "hint": "Look for dogs that are different from each other, and nothing that doesn't belong."
-     },
-     "big": {
-      "concept": "red",
-      "sets": [
-       [
-        {
-         "kind": "bird",
-         "color": "red"
-        },
-        {
-         "kind": "bird",
-         "color": "red"
-        },
-        {
-         "kind": "bird",
-         "color": "red"
-        },
-        {
-         "kind": "bird",
-         "color": "red"
-        }
-       ],
-       [
-        {
-         "kind": "cup",
-         "color": "red"
-        },
-        {
-         "kind": "box",
-         "color": "red"
-        },
-        {
-         "kind": "apple",
-         "color": "red"
-        },
-        {
-         "kind": "plane",
-         "color": "red"
-        }
-       ],
-       [
-        {
-         "kind": "fish",
-         "color": "green"
-        },
-        {
-         "kind": "plane",
-         "color": "red"
-        },
-        {
-         "kind": "cup",
-         "color": "red"
-        },
-        {
-         "kind": "box",
-         "color": "red"
-        }
-       ]
-      ],
-      "test": [
-       {
-        "kind": "cup",
-        "color": "yellow"
-       },
-       {
-        "kind": "cat",
-        "color": "white"
-       },
-       {
-        "kind": "bird",
-        "color": "orange"
-       },
-       {
-        "kind": "hat",
-        "color": "red"
-       },
-       {
-        "kind": "ball",
-        "color": "red"
-       },
-       {
-        "kind": "car",
-        "color": "red"
-       }
-      ],
-      "answer": 1,
-      "kinds": [
-       "narrow",
-       "right",
-       "mixed"
-      ],
-      "sorts": [
-       [
-        false,
-        false,
-        false,
-        false,
-        false,
-        false
-       ],
-       [
-        false,
-        false,
-        false,
-        true,
-        true,
-        true
-       ],
-       [
-        true,
-        false,
-        false,
-        true,
-        false,
-        true
-       ]
-      ],
-      "truth": [
-       false,
-       false,
-       false,
-       true,
-       true,
-       true
-      ],
-      "lessons": [
-       "Every picture in this set is an animal, so {R} thought that matters, and said no to a red hat.",
-       "These red things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
-       "This set has a green fish in it, so {R} got mixed up and said yes to a yellow cup."
-      ],
-      "say": "I'm learning what red means. Which pictures should I learn from?",
-      "ask": "Pick the best set to teach {R}.",
-      "why": "Set 2 is best. Its red things are different in other ways, so {R} learned the one thing that matters.",
-      "hint": "Look for red things that are different from each other, and nothing that doesn't belong."
-     }
-    },
-    {
-     "id": "teach-d-0002c",
-     "label": "Teach the robot",
-     "concept": "teach",
-     "kind": "teach",
-     "robot": 1,
-     "moral": "Robots learn from examples. Different examples teach them better.",
-     "early": {
-      "concept": "bird",
-      "sets": [
-       [
-        {
-         "kind": "bird",
-         "color": "orange"
-        },
-        {
-         "kind": "bird",
-         "color": "green"
-        },
-        {
-         "kind": "fish",
-         "color": "blue"
-        }
-       ],
-       [
-        {
-         "kind": "bird",
-         "color": "blue"
-        },
-        {
-         "kind": "bird",
-         "color": "orange"
-        },
-        {
-         "kind": "bird",
-         "color": "green"
-        }
-       ],
-       [
-        {
-         "kind": "bird",
-         "color": "purple"
-        },
-        {
-         "kind": "bird",
-         "color": "purple"
-        },
-        {
-         "kind": "bird",
-         "color": "purple"
-        }
-       ]
-      ],
-      "test": [
-       {
-        "kind": "bird",
-        "color": "yellow"
-       },
-       {
-        "kind": "bird",
-        "color": "red"
-       },
-       {
-        "kind": "dog",
-        "color": "white"
-       },
-       {
-        "kind": "fish",
-        "color": "orange"
-       }
-      ],
-      "answer": 1,
-      "kinds": [
-       "mixed",
-       "right",
-       "narrow"
-      ],
-      "sorts": [
-       [
-        true,
-        true,
-        true,
-        true
-       ],
-       [
-        true,
-        true,
-        false,
-        false
-       ],
-       [
-        false,
-        false,
-        false,
-        false
-       ]
-      ],
-      "truth": [
-       true,
-       true,
-       false,
-       false
-      ],
-      "lessons": [
-       "This set has a blue fish in it, so {R} got mixed up and said yes to a white dog.",
-       "These birds are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
-       "Every picture in this set is purple, so {R} thought that matters, and said no to a yellow bird."
-      ],
-      "say": "I'm learning what a bird is. Which pictures should I learn from?",
-      "ask": "Pick the best set to teach {R}.",
-      "why": "Set 2 is best. Its birds are different in other ways, so {R} learned the one thing that matters.",
-      "hint": "Look for birds that are different from each other, and nothing that doesn't belong."
-     },
-     "big": {
-      "concept": "animal",
-      "sets": [
-       [
-        {
-         "kind": "rabbit",
-         "color": "white"
-        },
-        {
-         "kind": "dog",
-         "color": "black"
-        },
-        {
-         "kind": "fish",
-         "color": "green"
-        },
-        {
-         "kind": "bird",
-         "color": "red"
-        }
-       ],
-       [
-        {
-         "kind": "ball",
-         "color": "green"
-        },
-        {
-         "kind": "fish",
-         "color": "green"
-        },
-        {
-         "kind": "rabbit",
-         "color": "white"
-        },
-        {
-         "kind": "bird",
-         "color": "red"
-        }
-       ],
-       [
-        {
-         "kind": "fish",
-         "color": "yellow"
-        },
-        {
-         "kind": "butterfly",
-         "color": "yellow"
-        },
-        {
-         "kind": "dog",
-         "color": "yellow"
-        },
-        {
-         "kind": "bird",
-         "color": "yellow"
-        }
-       ]
-      ],
-      "test": [
-       {
-        "kind": "cup",
-        "color": "blue"
-       },
-       {
-        "kind": "dog",
-        "color": "gray"
-       },
-       {
-        "kind": "car",
-        "color": "red"
-       },
-       {
-        "kind": "cat",
-        "color": "brown"
-       },
-       {
-        "kind": "bird",
-        "color": "blue"
-       },
-       {
-        "kind": "hat",
-        "color": "red"
-       }
-      ],
-      "answer": 0,
-      "kinds": [
-       "right",
-       "mixed",
-       "narrow"
-      ],
-      "sorts": [
-       [
-        false,
-        true,
-        false,
-        true,
-        true,
-        false
-       ],
-       [
-        true,
-        true,
-        true,
-        true,
-        true,
-        true
-       ],
-       [
-        false,
-        false,
-        false,
-        false,
-        false,
-        false
-       ]
-      ],
-      "truth": [
-       false,
-       true,
-       false,
-       true,
-       true,
-       false
-      ],
-      "lessons": [
-       "These animals are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
-       "This set has a green ball in it, so {R} got mixed up and said yes to a blue cup.",
-       "Every picture in this set is yellow, so {R} thought that matters, and said no to a gray dog."
-      ],
-      "say": "I'm learning what an animal is. Which pictures should I learn from?",
-      "ask": "Pick the best set to teach {R}.",
-      "why": "Set 1 is best. Its animals are different in other ways, so {R} learned the one thing that matters.",
-      "hint": "Look for animals that are different from each other, and nothing that doesn't belong."
-     }
-    }
-   ],
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "teach-d-0003",
-   "date": "2026-12-16",
-   "difficulty": 2,
-   "capstone": false,
-   "title": "Ask a good question",
-   "parts": [
-    {
-     "id": "teach-d-0003a",
-     "label": "Ask a good question",
-     "concept": "ask",
-     "kind": "ask",
-     "robot": 2,
-     "moral": "A good question cuts the choices in half.",
-     "early": {
-      "pictures": [
-       {
-        "kind": "banana",
-        "color": "yellow"
-       },
-       {
-        "kind": "apple",
-        "color": "red"
-       },
-       {
-        "kind": "pear",
-        "color": "yellow"
-       },
-       {
-        "kind": "orange",
-        "color": "orange"
-       }
-      ],
-      "choices": [
-       "fruit",
-       "color-red",
-       "round"
-      ],
-      "answer": 2,
-      "texts": [
-       "Is it a fruit?",
-       "Is it red?",
-       "Is it round?"
-      ],
-      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
-      "ask": "Which question helps most?",
-      "why": "\"Is it round?\" leaves 2 pictures, yes or no. \"Is it red?\" fits just one picture, and \"Is it a fruit?\" fits them all.",
-      "hint": "The best question gets a yes from half the pictures."
-     },
-     "big": {
-      "pictures": [
-       {
-        "kind": "hat",
-        "color": "green"
-       },
-       {
-        "kind": "apple",
-        "color": "yellow"
-       },
-       {
-        "kind": "fish",
-        "color": "yellow"
-       },
-       {
-        "kind": "ball",
-        "color": "green"
-       }
-      ],
-      "choices": [
-       [
-        "color-green",
-        "color-yellow"
-       ],
-       [
-        "color-green",
-        "round"
-       ],
-       [
-        "fruit",
-        "round"
-       ]
-      ],
-      "answer": 1,
-      "texts": [
-       "Is it green? Then: is it yellow?",
-       "Is it green? Then: is it round?",
-       "Is it a fruit? Then: is it round?"
-      ],
-      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
-      "ask": "Which two questions should you ask?",
-      "why": "\"Is it green? Then: is it round?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
-      "hint": "Each question should split the pictures in half, and in a different way."
-     }
-    },
-    {
-     "id": "teach-d-0003b",
-     "label": "Ask a good question",
-     "concept": "ask",
-     "kind": "ask",
-     "robot": 3,
-     "moral": "A good question cuts the choices in half.",
-     "early": {
-      "pictures": [
-       {
-        "kind": "rabbit",
-        "color": "brown"
-       },
-       {
-        "kind": "dog",
-        "color": "black"
-       },
-       {
-        "kind": "fish",
-        "color": "red"
-       },
-       {
-        "kind": "butterfly",
-        "color": "orange"
-       }
-      ],
-      "choices": [
-       "animal",
-       "color-brown",
-       "legs4"
-      ],
-      "answer": 2,
-      "texts": [
-       "Is it an animal?",
-       "Is it brown?",
-       "Does it have four legs?"
-      ],
-      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
-      "ask": "Which question helps most?",
-      "why": "\"Does it have four legs?\" leaves 2 pictures, yes or no. \"Is it brown?\" fits just one picture, and \"Is it an animal?\" fits them all.",
-      "hint": "The best question gets a yes from half the pictures."
-     },
-     "big": {
-      "pictures": [
-       {
-        "kind": "orange",
-        "color": "orange"
-       },
-       {
-        "kind": "ball",
-        "color": "red"
-       },
-       {
-        "kind": "rabbit",
-        "color": "gray"
-       },
-       {
-        "kind": "fish",
-        "color": "red"
-       }
-      ],
-      "choices": [
-       [
-        "legs",
-        "color-red"
-       ],
-       [
-        "animal",
-        "color-red"
-       ],
-       [
-        "animal",
-        "round"
-       ]
-      ],
-      "answer": 1,
-      "texts": [
-       "Does it have legs? Then: is it red?",
-       "Is it an animal? Then: is it red?",
-       "Is it an animal? Then: is it round?"
-      ],
-      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
-      "ask": "Which two questions should you ask?",
-      "why": "\"Is it an animal? Then: is it red?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
-      "hint": "Each question should split the pictures in half, and in a different way."
-     }
-    },
-    {
-     "id": "teach-d-0003c",
-     "label": "Ask a good question",
-     "concept": "ask",
-     "kind": "ask",
-     "robot": 0,
-     "moral": "A good question cuts the choices in half.",
-     "early": {
-      "pictures": [
-       {
-        "kind": "butterfly",
-        "color": "yellow"
-       },
-       {
-        "kind": "banana",
-        "color": "yellow"
-       },
-       {
-        "kind": "ball",
-        "color": "yellow"
-       },
-       {
-        "kind": "bird",
-        "color": "yellow"
-       }
-      ],
-      "choices": [
-       "toy",
-       "animal",
-       "color-yellow"
-      ],
-      "answer": 1,
-      "texts": [
-       "Is it a toy?",
-       "Is it an animal?",
-       "Is it yellow?"
-      ],
-      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
-      "ask": "Which question helps most?",
-      "why": "\"Is it an animal?\" leaves 2 pictures, yes or no. \"Is it a toy?\" fits just one picture, and \"Is it yellow?\" fits them all.",
-      "hint": "The best question gets a yes from half the pictures."
-     },
-     "big": {
-      "pictures": [
-       {
-        "kind": "butterfly",
-        "color": "blue"
-       },
-       {
-        "kind": "hat",
-        "color": "black"
-       },
-       {
-        "kind": "dog",
-        "color": "white"
-       },
-       {
-        "kind": "plane",
-        "color": "blue"
-       }
-      ],
-      "choices": [
-       [
-        "legs4",
-        "color-blue"
-       ],
-       [
-        "animal",
-        "color-blue"
-       ],
-       [
-        "animal",
-        "legs"
-       ]
-      ],
-      "answer": 1,
-      "texts": [
-       "Does it have four legs? Then: is it blue?",
-       "Is it an animal? Then: is it blue?",
-       "Is it an animal? Then: does it have legs?"
-      ],
-      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
-      "ask": "Which two questions should you ask?",
-      "why": "\"Is it an animal? Then: is it blue?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
-      "hint": "Each question should split the pictures in half, and in a different way."
-     }
-    }
-   ],
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "teach-d-0004",
-   "date": "2026-12-17",
+   "date": "2026-12-10",
    "difficulty": 2.5,
    "capstone": false,
    "title": "What’s the rule?",
    "parts": [
     {
-     "id": "teach-d-0004a",
+     "id": "teach-d-0001a",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -1418,7 +116,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0004b",
+     "id": "teach-d-0001b",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -1525,7 +223,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0004c",
+     "id": "teach-d-0001c",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -1615,18 +313,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 4,
-   "puzzleVersion": 1
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0005",
-   "date": "2026-12-18",
+   "id": "teach-d-0002",
+   "date": "2026-12-11",
    "difficulty": 3,
    "capstone": false,
    "title": "Say it clearly",
    "parts": [
     {
-     "id": "teach-d-0005a",
+     "id": "teach-d-0002a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -1723,7 +421,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0005b",
+     "id": "teach-d-0002b",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -1812,7 +510,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0005c",
+     "id": "teach-d-0002c",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -1895,18 +593,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 5,
-   "puzzleVersion": 1
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0006",
-   "date": "2026-12-19",
+   "id": "teach-d-0003",
+   "date": "2026-12-12",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Teach the robot",
    "parts": [
     {
-     "id": "teach-d-0006a",
+     "id": "teach-d-0003a",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -2154,7 +852,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0006b",
+     "id": "teach-d-0003b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -2402,7 +1100,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0006c",
+     "id": "teach-d-0003c",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -2650,18 +1348,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 6,
-   "puzzleVersion": 1
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0007",
-   "date": "2026-12-20",
+   "id": "teach-d-0004",
+   "date": "2026-12-13",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "teach-d-0007a",
+     "id": "teach-d-0004a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -2749,7 +1447,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0007b",
+     "id": "teach-d-0004b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -2997,7 +1695,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0007c",
+     "id": "teach-d-0004c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -3084,7 +1782,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0007d",
+     "id": "teach-d-0004d",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -3183,7 +1881,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0007e",
+     "id": "teach-d-0004e",
      "label": "Break it into steps",
      "concept": "steps",
      "kind": "steps",
@@ -3241,18 +1939,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 7,
-   "puzzleVersion": 1
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0008",
-   "date": "2026-12-21",
+   "id": "teach-d-0005",
+   "date": "2026-12-14",
    "difficulty": 1,
    "capstone": false,
    "title": "Say it clearly",
    "parts": [
     {
-     "id": "teach-d-0008a",
+     "id": "teach-d-0005a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -3335,7 +2033,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0008b",
+     "id": "teach-d-0005b",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -3418,7 +2116,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0008c",
+     "id": "teach-d-0005c",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -3514,18 +2212,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 8,
-   "puzzleVersion": 1
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0009",
-   "date": "2026-12-22",
+   "id": "teach-d-0006",
+   "date": "2026-12-15",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Teach the robot",
    "parts": [
     {
-     "id": "teach-d-0009a",
+     "id": "teach-d-0006a",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -3773,7 +2471,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0009b",
+     "id": "teach-d-0006b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -4021,7 +2719,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0009c",
+     "id": "teach-d-0006c",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -4269,18 +2967,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 9,
-   "puzzleVersion": 1
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0010",
-   "date": "2026-12-23",
+   "id": "teach-d-0007",
+   "date": "2026-12-16",
    "difficulty": 2,
    "capstone": false,
    "title": "Ask a good question",
    "parts": [
     {
-     "id": "teach-d-0010a",
+     "id": "teach-d-0007a",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -4367,7 +3065,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0010b",
+     "id": "teach-d-0007b",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -4454,7 +3152,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0010c",
+     "id": "teach-d-0007c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -4541,18 +3239,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 10,
-   "puzzleVersion": 1
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0011",
-   "date": "2026-12-24",
+   "id": "teach-d-0008",
+   "date": "2026-12-17",
    "difficulty": 2.5,
    "capstone": false,
    "title": "What’s the rule?",
    "parts": [
     {
-     "id": "teach-d-0011a",
+     "id": "teach-d-0008a",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -4655,7 +3353,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0011b",
+     "id": "teach-d-0008b",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -4762,7 +3460,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0011c",
+     "id": "teach-d-0008c",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -4869,18 +3567,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 11,
-   "puzzleVersion": 1
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0012",
-   "date": "2026-12-25",
+   "id": "teach-d-0009",
+   "date": "2026-12-18",
    "difficulty": 3,
    "capstone": false,
    "title": "Ask a good question",
    "parts": [
     {
-     "id": "teach-d-0012a",
+     "id": "teach-d-0009a",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -4967,7 +3665,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0012b",
+     "id": "teach-d-0009b",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -5054,7 +3752,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0012c",
+     "id": "teach-d-0009c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -5141,18 +3839,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 12,
-   "puzzleVersion": 1
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0013",
-   "date": "2026-12-26",
+   "id": "teach-d-0010",
+   "date": "2026-12-19",
    "difficulty": 3.5,
    "capstone": false,
    "title": "What’s the rule?",
    "parts": [
     {
-     "id": "teach-d-0013a",
+     "id": "teach-d-0010a",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -5279,7 +3977,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0013b",
+     "id": "teach-d-0010b",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -5406,7 +4104,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0013c",
+     "id": "teach-d-0010c",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -5505,18 +4203,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 13,
-   "puzzleVersion": 1
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0014",
-   "date": "2026-12-27",
+   "id": "teach-d-0011",
+   "date": "2026-12-20",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "teach-d-0014a",
+     "id": "teach-d-0011a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -5609,7 +4307,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0014b",
+     "id": "teach-d-0011b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -5857,7 +4555,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0014c",
+     "id": "teach-d-0011c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -5944,7 +4642,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0014d",
+     "id": "teach-d-0011d",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -6054,7 +4752,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0014e",
+     "id": "teach-d-0011e",
      "label": "Break it into steps",
      "concept": "steps",
      "kind": "steps",
@@ -6109,18 +4807,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 14,
-   "puzzleVersion": 1
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0015",
-   "date": "2026-12-28",
+   "id": "teach-d-0012",
+   "date": "2026-12-21",
    "difficulty": 1,
    "capstone": false,
    "title": "Say it clearly",
    "parts": [
     {
-     "id": "teach-d-0015a",
+     "id": "teach-d-0012a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -6209,7 +4907,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0015b",
+     "id": "teach-d-0012b",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -6300,7 +4998,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0015c",
+     "id": "teach-d-0012c",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -6398,18 +5096,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 15,
-   "puzzleVersion": 1
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0016",
-   "date": "2026-12-29",
+   "id": "teach-d-0013",
+   "date": "2026-12-22",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Teach the robot",
    "parts": [
     {
-     "id": "teach-d-0016a",
+     "id": "teach-d-0013a",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -6657,7 +5355,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0016b",
+     "id": "teach-d-0013b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -6905,7 +5603,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0016c",
+     "id": "teach-d-0013c",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -7153,18 +5851,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 16,
-   "puzzleVersion": 1
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0017",
-   "date": "2026-12-30",
+   "id": "teach-d-0014",
+   "date": "2026-12-23",
    "difficulty": 2,
    "capstone": false,
    "title": "Ask a good question",
    "parts": [
     {
-     "id": "teach-d-0017a",
+     "id": "teach-d-0014a",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -7251,7 +5949,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0017b",
+     "id": "teach-d-0014b",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -7338,7 +6036,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0017c",
+     "id": "teach-d-0014c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -7425,18 +6123,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 17,
-   "puzzleVersion": 1
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0018",
-   "date": "2026-12-31",
+   "id": "teach-d-0015",
+   "date": "2026-12-24",
    "difficulty": 2.5,
    "capstone": false,
    "title": "What’s the rule?",
    "parts": [
     {
-     "id": "teach-d-0018a",
+     "id": "teach-d-0015a",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -7555,7 +6253,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0018b",
+     "id": "teach-d-0015b",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -7645,7 +6343,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0018c",
+     "id": "teach-d-0015c",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -7727,18 +6425,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 18,
-   "puzzleVersion": 1
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0019",
-   "date": "2027-01-01",
+   "id": "teach-d-0016",
+   "date": "2026-12-25",
    "difficulty": 3,
    "capstone": false,
    "title": "Say it clearly",
    "parts": [
     {
-     "id": "teach-d-0019a",
+     "id": "teach-d-0016a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -7830,7 +6528,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0019b",
+     "id": "teach-d-0016b",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -7918,7 +6616,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0019c",
+     "id": "teach-d-0016c",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -8003,18 +6701,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 19,
-   "puzzleVersion": 1
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0020",
-   "date": "2027-01-02",
+   "id": "teach-d-0017",
+   "date": "2026-12-26",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Ask a good question",
    "parts": [
     {
-     "id": "teach-d-0020a",
+     "id": "teach-d-0017a",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -8101,7 +6799,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0020b",
+     "id": "teach-d-0017b",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -8188,7 +6886,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0020c",
+     "id": "teach-d-0017c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -8275,18 +6973,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 20,
-   "puzzleVersion": 1
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0021",
-   "date": "2027-01-03",
+   "id": "teach-d-0018",
+   "date": "2026-12-27",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "teach-d-0021a",
+     "id": "teach-d-0018a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -8377,7 +7075,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0021b",
+     "id": "teach-d-0018b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -8625,7 +7323,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0021c",
+     "id": "teach-d-0018c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -8712,7 +7410,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0021d",
+     "id": "teach-d-0018d",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -8819,7 +7517,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0021e",
+     "id": "teach-d-0018e",
      "label": "Break it into steps",
      "concept": "steps",
      "kind": "steps",
@@ -8874,18 +7572,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 21,
-   "puzzleVersion": 1
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0022",
-   "date": "2027-01-04",
+   "id": "teach-d-0019",
+   "date": "2026-12-28",
    "difficulty": 1,
    "capstone": false,
    "title": "Say it clearly",
    "parts": [
     {
-     "id": "teach-d-0022a",
+     "id": "teach-d-0019a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -8973,7 +7671,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0022b",
+     "id": "teach-d-0019b",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -9068,7 +7766,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0022c",
+     "id": "teach-d-0019c",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -9155,18 +7853,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 22,
-   "puzzleVersion": 1
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0023",
-   "date": "2027-01-05",
+   "id": "teach-d-0020",
+   "date": "2026-12-29",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Teach the robot",
    "parts": [
     {
-     "id": "teach-d-0023a",
+     "id": "teach-d-0020a",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -9414,7 +8112,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0023b",
+     "id": "teach-d-0020b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -9662,7 +8360,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0023c",
+     "id": "teach-d-0020c",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -9910,18 +8608,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 23,
-   "puzzleVersion": 1
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0024",
-   "date": "2027-01-06",
+   "id": "teach-d-0021",
+   "date": "2026-12-30",
    "difficulty": 2,
    "capstone": false,
    "title": "Ask a good question",
    "parts": [
     {
-     "id": "teach-d-0024a",
+     "id": "teach-d-0021a",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -10008,7 +8706,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0024b",
+     "id": "teach-d-0021b",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -10095,7 +8793,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0024c",
+     "id": "teach-d-0021c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -10182,18 +8880,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 24,
-   "puzzleVersion": 1
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0025",
-   "date": "2027-01-07",
+   "id": "teach-d-0022",
+   "date": "2026-12-31",
    "difficulty": 2.5,
    "capstone": false,
    "title": "What’s the rule?",
    "parts": [
     {
-     "id": "teach-d-0025a",
+     "id": "teach-d-0022a",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -10296,7 +8994,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0025b",
+     "id": "teach-d-0022b",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -10411,7 +9109,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0025c",
+     "id": "teach-d-0022c",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -10550,18 +9248,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 25,
-   "puzzleVersion": 1
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0026",
-   "date": "2027-01-08",
+   "id": "teach-d-0023",
+   "date": "2027-01-01",
    "difficulty": 3,
    "capstone": false,
    "title": "Teach the robot",
    "parts": [
     {
-     "id": "teach-d-0026a",
+     "id": "teach-d-0023a",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -10809,7 +9507,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0026b",
+     "id": "teach-d-0023b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -11057,7 +9755,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0026c",
+     "id": "teach-d-0023c",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -11305,18 +10003,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 26,
-   "puzzleVersion": 1
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0027",
-   "date": "2027-01-09",
+   "id": "teach-d-0024",
+   "date": "2027-01-02",
    "difficulty": 3.5,
    "capstone": false,
    "title": "What’s the rule?",
    "parts": [
     {
-     "id": "teach-d-0027a",
+     "id": "teach-d-0024a",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -11443,7 +10141,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0027b",
+     "id": "teach-d-0024b",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -11562,7 +10260,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0027c",
+     "id": "teach-d-0024c",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -11669,18 +10367,18 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 27,
-   "puzzleVersion": 1
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "teach-d-0028",
-   "date": "2027-01-10",
+   "id": "teach-d-0025",
+   "date": "2027-01-03",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "teach-d-0028a",
+     "id": "teach-d-0025a",
      "label": "Say it clearly",
      "concept": "path",
      "kind": "path",
@@ -11768,7 +10466,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0028b",
+     "id": "teach-d-0025b",
      "label": "Teach the robot",
      "concept": "teach",
      "kind": "teach",
@@ -12016,7 +10714,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0028c",
+     "id": "teach-d-0025c",
      "label": "Ask a good question",
      "concept": "ask",
      "kind": "ask",
@@ -12103,7 +10801,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0028d",
+     "id": "teach-d-0025d",
      "label": "What’s the rule?",
      "concept": "rule",
      "kind": "rule",
@@ -12222,7 +10920,7 @@ window.TEACHFABLES_BANK = {
      }
     },
     {
-     "id": "teach-d-0028e",
+     "id": "teach-d-0025e",
      "label": "Break it into steps",
      "concept": "steps",
      "kind": "steps",
@@ -12277,8 +10975,8 @@ window.TEACHFABLES_BANK = {
      }
     }
    ],
-   "serial": 28,
-   "puzzleVersion": 1
+   "serial": 25,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [

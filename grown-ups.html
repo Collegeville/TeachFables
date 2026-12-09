@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>TeachFables: for grown-ups</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <style>
+    :root { color-scheme: light dark; --ink: light-dark(#2a2118, #f3ede4); --bg: light-dark(#fffaf3, #1f1a16); --soft: light-dark(#6b5d50, #c8bcae); --accent: light-dark(#c2410c, #fb923c); --line: light-dark(#ead9c6, #4a3d33); }
+    body { margin: 0 auto; max-width: 720px; padding: 24px 20px 48px; font: 17px/1.55 ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+    h1 { margin: 0 0 4px; color: var(--accent); }
+    h2 { margin-top: 32px; padding-top: 12px; border-top: 2px solid var(--line); }
+    a { color: var(--accent); }
+    dt { font-weight: 700; margin-top: 14px; }
+    dd { margin: 4px 0 0; }
+    .moral { color: var(--soft); font-style: italic; }
+    footer { margin-top: 40px; color: var(--soft); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <p><a href="./">← Back to the game</a></p>
+  <h1>For grown-ups</h1>
+  <p>TeachFables is a daily puzzle for children, about 5 to 12. A friendly robot wants to learn, and the child is the teacher. Robots and AI tools do what they are told and learn from the examples they are given, so the habit we hope to build is: <b>to work well with a computer, say clearly what you want, and teach it with good examples.</b></p>
+
+  <h2>What each puzzle teaches</h2>
+  <dl>
+    <dt>Say it clearly</dt>
+    <dd>The child taps arrows to walk the robot to a star, past rocks, then taps Go and watches it do exactly what it was told. Any way that reaches the star counts; Big kid puzzles ask for the fewest steps. Every grid is checked by a search to have a way through and to have the shortest length the puzzle states.</dd>
+    <dd class="moral">The robot does exactly what you say, so say it clearly.</dd>
+    <dt>Teach the robot</dt>
+    <dd>The robot is learning a word (cat, fruit, red, round). The child picks which of three sets of example pictures will teach it best. The robot is a tiny learner: it keeps what every example shares, then sorts new pictures. One set is too narrow (all orange cats, so it thinks a cat must be orange), one has a wrong example mixed in, and one sorts every new picture right. The game shows the robot's sorting, so the child sees why variety matters. This is, in miniature, how real AI learns from data.</dd>
+    <dd class="moral">Robots learn from examples. Different examples teach them better.</dd>
+    <dt>Ask a good question</dt>
+    <dd>The robot is thinking of one of four pictures. The child picks the yes-or-no question that helps most: the one that splits the pictures in half. Big kid puzzles pick two questions that always find the picture. Every choice is scored by counting.</dd>
+    <dd class="moral">A good question cuts the choices in half.</dd>
+    <dt>What's the rule?</dt>
+    <dd>A row of shapes, dots or numbers; the child taps what comes next. A puzzle is used only when every rule in a small library that fits the row (repeat, add the same each time, double, take turns adding two numbers, two patterns at once) gives the same next item, so there is exactly one answer.</dd>
+    <dd class="moral">Robots find patterns. You can too: look for what repeats or grows.</dd>
+    <dt>Break it into steps</dt>
+    <dd>On Sundays and in Unlimited: picture cards for an everyday job (making a sandwich, washing hands, planting a flower) to tap in order. Each step needs the one before, and the build checks that only one order works.</dd>
+    <dd class="moral">A big job is easier in small steps, in the right order.</dd>
+  </dl>
+
+  <h2>The two levels</h2>
+  <p><b>Early reader</b> (about 5 to 7, or any age with a grown-up): short sentences of at most 20 words, read aloud by the browser, small grids, three examples per set, and three steps. <b>Big kid</b> (about 8 to 12): at most 35 words, bigger grids in the fewest steps, harder words to teach, two-question chains, number rules, and whole jobs. Every daily puzzle is built at both levels, so siblings can play the same puzzle together. You can switch levels before answering.</p>
+
+  <h2>How a day works</h2>
+  <p>Each day has a round of three puzzles of one kind; Sunday has one of each of the five. A wrong answer gets a gentle "Let's look again" and a second try, and then the answer and why. Every puzzle played earns a star, right or wrong. There are no timers, no scores shown to the child, and no streak to lose. The game's Stats page shows the right answers in a "For grown-ups" section, closed by default.</p>
+
+  <h2>Privacy</h2>
+  <p>Nothing is sent anywhere. Progress is kept only in this browser, on this device. There are no accounts, no ads, no trackers and no fonts loaded from other sites. The game never uses a microphone or camera. Reading aloud uses the voice built into the browser.</p>
+
+  <h2>Found a problem?</h2>
+  <p>If an answer looks wrong, or a picture or sentence could upset a child, please <a href="https://github.com/Collegeville/TeachFables/issues/new">report it on GitHub</a>. Each puzzle's answer screen also has a "Report a problem" link that fills in the puzzle's number.</p>
+
+  <footer>Copyright, 2026, Michael A. Heroux. Code under the MIT License; puzzles and pictures under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+/* TeachFables: the boards (path grid and arrow tiles, picture sets, rows, step cards). The shared
+   kids styles (fables-core/kids/kids.css) do the rest. © 2026 Michael A. Heroux. MIT License. */
+
+.teach-note { margin: 4px 0 6px; font: 700 1rem/1.3 var(--kid-font); text-align: center; }
+.teach-lesson { margin: 6px 0 0; font: 600 1rem/1.35 var(--kid-font); }
+
+/* Say it clearly: the grid, the program, the arrows */
+.teach-gridbox { width: min(100%, 300px); margin: 0 auto 10px; }
+.teach-gridbox svg { display: block; width: 100%; height: auto; }
+.teach-program { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; min-height: 44px; margin: 0 0 10px; font: 600 1rem/1.3 var(--kid-font); text-align: center; }
+.teach-program .kids-svg { width: 36px; }
+.teach-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.teach-arrow .kids-svg { width: 44px; }
+.teach-undo { grid-column: span 2; font-size: 1.15rem; }
+.teach-go { grid-column: span 2; justify-content: center; text-align: center; font-size: 1.5rem; }
+.teach-go:disabled, .teach-undo:disabled { opacity: 0.45; cursor: default; }
+
+/* Pictures in rows: the sets to teach with, the new pictures, the pictures to ask about */
+.teach-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.teach-pic { position: relative; display: inline-flex; width: 56px; padding: 3px; border-radius: 12px; background: #fff6e0; }
+.teach-row.big .teach-pic { width: 76px; }
+.teach-pic .kids-svg { width: 100%; }
+.teach-pic.sorted.ok { box-shadow: 0 0 0 3px var(--kid-yes); }
+.teach-pic.sorted.slip { box-shadow: 0 0 0 4px #e0544f; }
+.teach-said { position: absolute; left: 50%; bottom: -10px; transform: translateX(-50%); padding: 0 6px; border-radius: 8px; background: #22324f; color: #fff; font: 700 0.75rem/1.4 var(--kid-font); }
+.teach-sorted .teach-row { gap: 8px 6px; padding-bottom: 8px; }
+.teach-sorted { margin-top: 12px; padding: 8px; border-radius: 16px; background: var(--kid-card); }
+.kids-answers.list .kids-answer { justify-content: flex-start; flex-wrap: wrap; text-align: left; }
+.teach-setname { flex: none; min-width: 56px; }
+
+/* What's the rule? */
+.teach-rule { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; margin-bottom: 12px; color: var(--kid-ink); }
+.teach-token { display: inline-grid; place-items: center; width: 46px; min-height: 46px; }
+.teach-token .kids-svg { width: 100%; }
+.teach-next { border: 3px dashed var(--kid-line); border-radius: 12px; font: 700 1.6rem/1 var(--kid-font); }
+.teach-choice { width: 56px !important; }
+
+/* Break it into steps */
+.teach-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 10px; }
+.teach-card { position: relative; flex-direction: column; padding: 8px; font-size: 1rem !important; text-align: center; }
+.teach-card .kids-svg { width: 100%; max-width: 110px; }
+.teach-card.is-picked { opacity: 0.7; }
+.teach-badge { position: absolute; left: 6px; top: 6px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #ffc94a; color: #22324f; font: 700 1.2rem/1 var(--kid-font); border: 3px solid var(--kid-line); }

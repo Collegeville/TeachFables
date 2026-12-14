@@ -1904,7 +1904,7 @@ window.TEACHFABLES_BANK = {
        "2": "Bake them in the oven",
        "4": "Eat a cookie!"
       },
-      "say": "Help me bake cookies with a grown-up! The steps are mixed up.",
+      "say": "Let's bake cookies with a grown-up! The steps are mixed up.",
       "ask": "Tap them in order: first, next, last.",
       "why": "First: shape the cookies. Next: bake them in the oven. Last: eat a cookie.",
       "hint": "What has to happen first, before anything else can?"
@@ -1932,7 +1932,7 @@ window.TEACHFABLES_BANK = {
        "3": "Let them cool",
        "4": "Eat a cookie!"
       },
-      "say": "Help me bake cookies with a grown-up! The steps are mixed up.",
+      "say": "Let's bake cookies with a grown-up! The steps are mixed up.",
       "ask": "Tap the cards in the order you would do them.",
       "why": "First: mix the dough. Next: shape the cookies. Then: bake them in the oven. Then: let them cool. Last: eat a cookie.",
       "hint": "What has to happen first, before anything else can?"
@@ -1940,7 +1940,7 @@ window.TEACHFABLES_BANK = {
     }
    ],
    "serial": 4,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "teach-d-0005",
@@ -4775,7 +4775,7 @@ window.TEACHFABLES_BANK = {
        "1": "Brush all your teeth",
        "2": "Rinse with water"
       },
-      "say": "Help me brush your teeth! The steps are mixed up.",
+      "say": "Let's brush our teeth! The steps are mixed up.",
       "ask": "Tap them in order: first, next, last.",
       "why": "First: squeeze toothpaste on the brush. Next: brush all your teeth. Last: rinse with water.",
       "hint": "What has to happen first, before anything else can?"
@@ -4800,7 +4800,7 @@ window.TEACHFABLES_BANK = {
        "2": "Rinse with water",
        "3": "Put the brush away"
       },
-      "say": "Help me brush your teeth! The steps are mixed up.",
+      "say": "Let's brush our teeth! The steps are mixed up.",
       "ask": "Tap the cards in the order you would do them.",
       "why": "First: squeeze toothpaste on the brush. Next: brush all your teeth. Then: rinse with water. Last: put the brush away.",
       "hint": "What has to happen first, before anything else can?"
@@ -4808,7 +4808,7 @@ window.TEACHFABLES_BANK = {
     }
    ],
    "serial": 11,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "teach-d-0012",
@@ -7540,7 +7540,7 @@ window.TEACHFABLES_BANK = {
        "1": "Put it in an envelope",
        "3": "Put it in the mailbox"
       },
-      "say": "Help me mail a letter! The steps are mixed up.",
+      "say": "Let's mail a letter! The steps are mixed up.",
       "ask": "Tap them in order: first, next, last.",
       "why": "First: write a letter. Next: put it in an envelope. Last: put it in the mailbox.",
       "hint": "What has to happen first, before anything else can?"
@@ -7565,7 +7565,7 @@ window.TEACHFABLES_BANK = {
        "2": "Stick on a stamp",
        "3": "Put it in the mailbox"
       },
-      "say": "Help me mail a letter! The steps are mixed up.",
+      "say": "Let's mail a letter! The steps are mixed up.",
       "ask": "Tap the cards in the order you would do them.",
       "why": "First: write a letter. Next: put it in an envelope. Then: stick on a stamp. Last: put it in the mailbox.",
       "hint": "What has to happen first, before anything else can?"
@@ -7573,7 +7573,7 @@ window.TEACHFABLES_BANK = {
     }
    ],
    "serial": 18,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "teach-d-0019",
@@ -10943,7 +10943,7 @@ window.TEACHFABLES_BANK = {
        "1": "Wrap the box in paper",
        "3": "Give it to a friend"
       },
-      "say": "Help me wrap a present! The steps are mixed up.",
+      "say": "Let's wrap a present! The steps are mixed up.",
       "ask": "Tap them in order: first, next, last.",
       "why": "First: put the gift in a box. Next: wrap the box in paper. Last: give it to a friend.",
       "hint": "What has to happen first, before anything else can?"
@@ -10968,7 +10968,7 @@ window.TEACHFABLES_BANK = {
        "2": "Tie on a bow",
        "3": "Give it to a friend"
       },
-      "say": "Help me wrap a present! The steps are mixed up.",
+      "say": "Let's wrap a present! The steps are mixed up.",
       "ask": "Tap the cards in the order you would do them.",
       "why": "First: put the gift in a box. Next: wrap the box in paper. Then: tie on a bow. Last: give it to a friend.",
       "hint": "What has to happen first, before anything else can?"
@@ -10976,7 +10976,7 @@ window.TEACHFABLES_BANK = {
     }
    ],
    "serial": 25,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "teach-d-0026",
@@ -12570,13 +12570,13 @@ window.TEACHFABLES_BANK = {
      "1": "Drop in a seed",
      "3": "Water it"
     },
-    "say": "Help me plant a flower! The steps are mixed up.",
+    "say": "Let's plant a flower! The steps are mixed up.",
     "ask": "Tap them in order: first, next, last.",
     "why": "First: dig a hole. Next: drop in a seed. Last: water it.",
     "hint": "What has to happen first, before anything else can?"
    },
    "serial": 5,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "teach-u-0006",
@@ -12864,13 +12864,13 @@ window.TEACHFABLES_BANK = {
      "3": "Rinse off the bubbles",
      "4": "Dry them with a towel"
     },
-    "say": "Help me wash your hands! The steps are mixed up.",
+    "say": "Let's wash our hands! The steps are mixed up.",
     "ask": "Tap them in order: first, next, last.",
     "why": "First: rub on soap. Next: rinse off the bubbles. Last: dry them with a towel.",
     "hint": "What has to happen first, before anything else can?"
    },
    "serial": 10,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "teach-u-0011",
@@ -13171,13 +13171,13 @@ window.TEACHFABLES_BANK = {
      "1": "Put a middle ball on top",
      "2": "Put a small head on top"
     },
-    "say": "Help me build a snowman! The steps are mixed up.",
+    "say": "Let's build a snowman! The steps are mixed up.",
     "ask": "Tap them in order: first, next, last.",
     "why": "First: roll a big snowball. Next: put a middle ball on top. Last: put a small head on top.",
     "hint": "What has to happen first, before anything else can?"
    },
    "serial": 15,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "teach-u-0016",
@@ -13491,13 +13491,13 @@ window.TEACHFABLES_BANK = {
      "1": "Spread jam on one slice",
      "2": "Put the slices together"
     },
-    "say": "Help me make a jam sandwich! The steps are mixed up.",
+    "say": "Let's make a jam sandwich! The steps are mixed up.",
     "ask": "Tap them in order: first, next, last.",
     "why": "First: get two slices of bread. Next: spread jam on one slice. Last: put the slices together.",
     "hint": "What has to happen first, before anything else can?"
    },
    "serial": 20,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "teach-u-0021",
@@ -15951,13 +15951,13 @@ window.TEACHFABLES_BANK = {
      "2": "Cover it with dirt",
      "3": "Water it"
     },
-    "say": "Help me plant a flower! The steps are mixed up.",
+    "say": "Let's plant a flower! The steps are mixed up.",
     "ask": "Tap the cards in the order you would do them.",
     "why": "First: dig a hole. Next: drop in a seed. Then: cover it with dirt. Last: water it.",
     "hint": "What has to happen first, before anything else can?"
    },
    "serial": 55,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "teach-u-0056",
@@ -16309,13 +16309,13 @@ window.TEACHFABLES_BANK = {
      "3": "Rinse off the bubbles",
      "4": "Dry them with a towel"
     },
-    "say": "Help me wash your hands! The steps are mixed up.",
+    "say": "Let's wash our hands! The steps are mixed up.",
     "ask": "Tap the cards in the order you would do them.",
     "why": "First: wet your hands. Next: rub on soap. Then: scrub until it bubbles. Then: rinse off the bubbles. Last: dry them with a towel.",
     "hint": "What has to happen first, before anything else can?"
    },
    "serial": 60,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "teach-u-0061",
@@ -16656,13 +16656,13 @@ window.TEACHFABLES_BANK = {
      "2": "Put a small head on top",
      "3": "Give it a face"
     },
-    "say": "Help me build a snowman! The steps are mixed up.",
+    "say": "Let's build a snowman! The steps are mixed up.",
     "ask": "Tap the cards in the order you would do them.",
     "why": "First: roll a big snowball. Next: put a middle ball on top. Then: put a small head on top. Last: give it a face.",
     "hint": "What has to happen first, before anything else can?"
    },
    "serial": 65,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "teach-u-0066",
@@ -17013,13 +17013,13 @@ window.TEACHFABLES_BANK = {
      "2": "Put the slices together",
      "3": "Eat it!"
     },
-    "say": "Help me make a jam sandwich! The steps are mixed up.",
+    "say": "Let's make a jam sandwich! The steps are mixed up.",
     "ask": "Tap the cards in the order you would do them.",
     "why": "First: get two slices of bread. Next: spread jam on one slice. Then: put the slices together. Last: eat it.",
     "hint": "What has to happen first, before anything else can?"
    },
    "serial": 70,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "teach-u-0071",

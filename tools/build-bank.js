@@ -444,7 +444,9 @@ function makeSteps(level, job) {
   const n = ids.length;
   return {
     job, shown, answer: order, labels: Object.fromEntries(ids.map((i) => [i, J.steps[i].label])),
-    say: `Help me ${J.name}! The steps are mixed up.`,
+    // "Let's", not "Help me": read aloud, "me" ran into the next word ("me bake", "me make",
+    // "me brush"), and some voices blurred it (issue #5).
+    say: `Let's ${J.name}! The steps are mixed up.`,
     ask: level === 'early' ? 'Tap them in order: first, next, last.' : 'Tap the cards in the order you would do them.',
     why: order.map((i, k) => `${k === n - 1 ? 'Last' : ORDINAL[Math.min(k, 3)]}: ${J.steps[i].label.toLowerCase().replace(/!$/, '')}.`).join(' '),
     hint: 'What has to happen first, before anything else can?',

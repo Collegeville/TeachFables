@@ -41,7 +41,7 @@
       ],
     },
     hands: {
-      name: 'wash your hands', early: [1, 3, 4],
+      name: 'wash our hands', early: [1, 3, 4],
       steps: [
         { label: 'Wet your hands', draw: () => hand(26, 40) + hand(52, 40) + drops([[36, 14], [50, 20], [64, 12], [44, 30]]) },
         { label: 'Rub on soap', draw: () => hand(26, 40) + hand(52, 40) + '<rect x="38" y="12" width="26" height="16" rx="6" fill="#f9a8d4" ' + S + '/>' },
@@ -88,7 +88,7 @@
       ],
     },
     teeth: {
-      name: 'brush your teeth', early: [0, 1, 2],
+      name: 'brush our teeth', early: [0, 1, 2],
       steps: [
         { label: 'Squeeze toothpaste on the brush', draw: () => '<rect x="10" y="56" width="62" height="10" rx="5" fill="#5ec2c6" ' + S + '/><rect x="56" y="46" width="22" height="10" rx="2" fill="#fff" ' + S + ' stroke-width="2"/><path d="M58 46 Q66 40 76 46" fill="#fff" stroke="#9fb0d6" stroke-width="3"/><path d="M70 14 L92 30 L84 38 L64 22 Z" fill="#f7f4ec" ' + S + '/>' },
         { label: 'Brush all your teeth', draw: () => '<path d="M20 40 Q50 24 80 40 Q80 70 50 76 Q20 70 20 40 Z" fill="#ff8f88" ' + S + '/><path d="M28 42 L72 42 L70 52 L30 52 Z" fill="#fff" ' + S + ' stroke-width="2"/><rect x="58" y="56" width="40" height="8" rx="4" fill="#5ec2c6" ' + S + ' stroke-width="2"/>' + bubbles([[30, 62, 4], [40, 66, 3]]) },

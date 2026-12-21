@@ -48,7 +48,22 @@
     return say;
   }
 
+  // The robot's name goes into the morals too; the core shows them as they are.
+  for (const p of [...BANK.daily.flatMap((day) => [day, ...(day.parts ?? [])]), ...BANK.unlimited]) {
+    if (p.moral) p.moral = named(p.moral, kit.robotOf(p));
+  }
+
   // ------------------------------------------------------------------ path: say it clearly
+  // After a solved path, the note tells the way the child found, the same one the board shows, not
+  // the stored example, which may be a different way (issue #9).
+  function whyText(puzzle, d) {
+    const won = puzzle.kind === 'path' && (store.loadState(puzzle.id)?.answers ?? []).find((a) => check(puzzle, a).correct)?.v;
+    if (!won) return d.why;
+    return d.fewest
+      ? `You found a shortest way! ${won.length} steps: ${Boards.routeWords(won)}. The rocks are in the way, so {R} has to go around.`
+      : `Your way works: ${Boards.routeWords(won)}. {R} goes exactly where you say, one square for each arrow.`;
+  }
+
   const drafts = new Map(); // the arrows the child has tapped so far, per puzzle and level
   let busy = false;
   function pathBoard(puzzle, d, level, play, redraw) {
@@ -56,14 +71,14 @@
     const key = `${puzzle.id}:${level}`;
     const draft = drafts.get(key) ?? [];
     const last = play.answers.at(-1)?.v;
+    const shown = play.done ? (play.solved && last ? last : d.solution) : null; // the way on the board at the end
     const max = level === 'early' ? 8 : 12;
     const gridBox = el('div', { class: 'teach-gridbox' });
     const drawGrid = (opts) => { gridBox.innerHTML = Boards.gridSvg(d, { color: robot.head, label: `A grid. ${robot.name} is at one square, and the star is at another. Rocks are in the way.`, ...opts }); };
 
     if (play.done) {
       const won = play.solved && last;
-      const route = won ? last : d.solution;
-      const trail = Boards.run(d, route).trail;
+      const trail = Boards.run(d, shown).trail;
       drawGrid(won ? { at: trail.at(-1), path: trail } : { path: trail });
     } else if (last && !draft.length) {
       const trail = Boards.run(d, last).trail;
@@ -71,7 +86,7 @@
     } else drawGrid();
 
     const strip = el('div', { class: 'teach-program', 'aria-live': 'polite' },
-      draft.length ? draft.map((c) => svg(Boards.ARROW_SVG(Number(c)), 'teach-step-arrow'))
+      (shown ?? draft).length ? (shown ?? draft).map((c) => svg(Boards.ARROW_SVG(Number(c)), 'teach-step-arrow'))
         : el('em', {}, play.done ? '' : last ? (Boards.run(d, last).bumped ? 'Bump! I did exactly what you said, and something was in my way. Try again!' : 'I did exactly what you said, and ended up here. Try again!') : named('Tap the arrows to tell {R} where to go.', robot)));
 
     const go = () => {
@@ -218,6 +233,6 @@
     intro: false, // the game's own welcome, with the level choice, comes first
     render,
     check,
-    resultNote: (puzzle) => kit.resultNote(puzzle),
+    resultNote: (puzzle) => kit.resultNote(puzzle, (d) => whyText(puzzle, d)),
   });
 })();

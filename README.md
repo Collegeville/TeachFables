@@ -6,7 +6,7 @@ A daily puzzle for children, about ages 5 to 12, and younger with a grown-up rea
 
 ## Status: live
 
-TeachFables went live with its first daily puzzle on 2026-12-10. As of 2026-12-30 it has four weeks of daily puzzles (28 days, **through 2027-01-06**) and 100 Unlimited puzzles, each at both levels. When the daily puzzles run out, FablesCore replays the collection until new weeks are added.
+TeachFables went live with its first daily puzzle on 2026-12-10. As of 2026-12-30 it has 60 days of daily puzzles (**through 2027-02-07**, each at both levels) and 100 Unlimited puzzles: edition 1, 28 days through 2027-01-06, and edition 2, 32 more. When the daily puzzles run out, FablesCore replays the collection until new weeks are added.
 
 ## How it plays
 
@@ -36,7 +36,7 @@ The pictures and their features (what a thing is, its group, color, legs, whethe
 
 ## Publishing
 
-`.github/workflows/publish.yml` runs just after midnight US Central every day, on every push to `main`, and on demand. It runs the tests, builds `dist/` with `tools/build-site.js`, and deploys to GitHub Pages. Only daily puzzles through today are published. **Still to do:** the first edition is published but not pinned yet. Copy the bank into `test/fixtures/bank-v1.json` before adding weeks, so later editions can never change a published puzzle (the test that checks this is skipped until then).
+`.github/workflows/publish.yml` runs just after midnight US Central every day, on every push to `main`, and on demand. It runs the tests, builds `dist/` with `tools/build-site.js`, and deploys to GitHub Pages. Only daily puzzles through today are published. `test/fixtures/bank-v1.json` pins the first edition, so later editions can never change a published puzzle. To add weeks, add an edition after the last one (like `EDITION_2` in `tools/build-bank.js`), and pin the bank as it was in a new fixture.
 
 ## FablesCore
 

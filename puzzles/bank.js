@@ -12279,6 +12279,14336 @@ window.TEACHFABLES_BANK = {
    ],
    "serial": 28,
    "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0029",
+   "date": "2027-01-07",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "What’s the rule?",
+   "parts": [
+    {
+     "id": "teach-d-0029a",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 0,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "orange"
+        },
+        {
+         "shape": "heart",
+         "color": "green"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats orange star and green heart. So next comes green heart.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 11
+       },
+       {
+        "n": 15
+       },
+       {
+        "n": 19
+       },
+       {
+        "n": 23
+       },
+       {
+        "n": 27
+       }
+      ],
+      "choices": [
+       {
+        "n": 31
+       },
+       {
+        "n": 30
+       },
+       {
+        "n": 27
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "grow",
+       "step": 4
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 4 more than the one before. 27 + 4 = 31.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0029b",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 1,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "n": 3
+       },
+       {
+        "n": 5
+       },
+       {
+        "n": 7
+       },
+       {
+        "n": 9
+       },
+       {
+        "n": 11
+       }
+      ],
+      "choices": [
+       {
+        "n": 13
+       },
+       {
+        "n": 11
+       },
+       {
+        "n": 14
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "grow",
+       "step": 2
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "Each number is 2 more than the one before. 11 + 2 = 13.",
+      "hint": "How much does it change each time?"
+     },
+     "big": {
+      "row": [
+       {
+        "n": 4
+       },
+       {
+        "n": 8
+       },
+       {
+        "n": 10
+       },
+       {
+        "n": 14
+       },
+       {
+        "n": 16
+       },
+       {
+        "n": 20
+       }
+      ],
+      "choices": [
+       {
+        "n": 21
+       },
+       {
+        "n": 23
+       },
+       {
+        "n": 22
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "alternate",
+       "a": 4,
+       "b": 2
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 4, then 2, then 4, then 2. Next it adds 2: 22.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0029c",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 2,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "green"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "green"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "circle",
+         "color": "green"
+        },
+        {
+         "shape": "square",
+         "color": "yellow"
+        },
+        {
+         "shape": "star",
+         "color": "green"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats green circle, yellow square and green star. So next comes yellow square.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 6
+       },
+       {
+        "n": 10
+       },
+       {
+        "n": 15
+       },
+       {
+        "n": 19
+       },
+       {
+        "n": 24
+       },
+       {
+        "n": 28
+       }
+      ],
+      "choices": [
+       {
+        "n": 35
+       },
+       {
+        "n": 33
+       },
+       {
+        "n": 32
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "alternate",
+       "a": 4,
+       "b": 5
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 4, then 5, then 4, then 5. Next it adds 5: 33.",
+      "hint": "How much does it change each time?"
+     }
+    }
+   ],
+   "serial": 29,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0030",
+   "date": "2027-01-08",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Say it clearly",
+   "parts": [
+    {
+     "id": "teach-d-0030a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 3,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       1
+      ],
+      "star": [
+       1,
+       1
+      ],
+      "rocks": [
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "fewest": false,
+      "best": 4,
+      "solution": [
+       "0",
+       "3",
+       "3",
+       "2"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, left, left, down. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       4,
+       0
+      ],
+      "star": [
+       4,
+       4
+      ],
+      "rocks": [
+       [
+        4,
+        3
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": true,
+      "best": 8,
+      "solution": [
+       "2",
+       "2",
+       "3",
+       "3",
+       "2",
+       "2",
+       "1",
+       "1"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 8 steps.",
+      "why": "The shortest way is 8 steps, for example down, down, left, left, down, down, right, right. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0030b",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 0,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       1,
+       1
+      ],
+      "star": [
+       2,
+       3
+      ],
+      "rocks": [
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "1",
+       "2",
+       "2"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: right, down, down. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       2
+      ],
+      "star": [
+       4,
+       2
+      ],
+      "rocks": [
+       [
+        3,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "fewest": true,
+      "best": 8,
+      "solution": [
+       "0",
+       "0",
+       "1",
+       "1",
+       "1",
+       "1",
+       "2",
+       "2"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 8 steps.",
+      "why": "The shortest way is 8 steps, for example up, up, right, right, right, right, down, down. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0030c",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 1,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       1
+      ],
+      "star": [
+       1,
+       0
+      ],
+      "rocks": [
+       [
+        3,
+        2
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "0",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       1,
+       4
+      ],
+      "star": [
+       0,
+       0
+      ],
+      "rocks": [
+       [
+        1,
+        3
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "fewest": true,
+      "best": 7,
+      "solution": [
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "3",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 7 steps.",
+      "why": "The shortest way is 7 steps, for example right, up, up, up, up, left, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    }
+   ],
+   "serial": 30,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0031",
+   "date": "2027-01-09",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Teach the robot",
+   "parts": [
+    {
+     "id": "teach-d-0031a",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 2,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "bird",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "purple"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "butterfly",
+        "color": "purple"
+       },
+       {
+        "kind": "bird",
+        "color": "red"
+       },
+       {
+        "kind": "cat",
+        "color": "brown"
+       },
+       {
+        "kind": "bird",
+        "color": "green"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        true,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       true
+      ],
+      "lessons": [
+       "These birds are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is orange, so {R} thought that matters, and said no to a red bird.",
+       "This set has an orange ball in it, so {R} got mixed up and said yes to a purple butterfly."
+      ],
+      "say": "I'm learning what a bird is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its birds are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for birds that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "animal",
+      "sets": [
+       [
+        {
+         "kind": "car",
+         "color": "green"
+        },
+        {
+         "kind": "cat",
+         "color": "white"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "dog",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "yellow"
+        },
+        {
+         "kind": "cat",
+         "color": "white"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "black"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "hat",
+        "color": "red"
+       },
+       {
+        "kind": "hat",
+        "color": "black"
+       },
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "dog",
+        "color": "gray"
+       },
+       {
+        "kind": "butterfly",
+        "color": "blue"
+       },
+       {
+        "kind": "butterfly",
+        "color": "purple"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       true,
+       true,
+       true
+      ],
+      "lessons": [
+       "This set has a green toy car in it, so {R} got mixed up and said yes to a red hat.",
+       "These animals are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is black, so {R} thought that matters, and said no to a gray dog."
+      ],
+      "say": "I'm learning what an animal is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its animals are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for animals that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0031b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 3,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "fish",
+      "sets": [
+       [
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "green"
+        },
+        {
+         "kind": "fish",
+         "color": "green"
+        },
+        {
+         "kind": "fish",
+         "color": "green"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "fish",
+        "color": "orange"
+       },
+       {
+        "kind": "car",
+        "color": "green"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "brown"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        true,
+        false,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "lessons": [
+       "This set has a blue bird in it, so {R} got mixed up and said yes to an orange butterfly.",
+       "Every picture in this set is green, so {R} thought that matters, and said no to an orange fish.",
+       "These fish are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a fish is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its fish are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fish that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "toy",
+      "sets": [
+       [
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "car",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "blue"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "blue"
+        },
+        {
+         "kind": "car",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "plane",
+        "color": "red"
+       },
+       {
+        "kind": "plane",
+        "color": "white"
+       },
+       {
+        "kind": "hat",
+        "color": "black"
+       },
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "car",
+        "color": "green"
+       },
+       {
+        "kind": "dog",
+        "color": "black"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       false,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is yellow, so {R} thought that matters, and said no to a red toy plane.",
+       "These toys are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a yellow bird in it, so {R} got mixed up and said yes to a black hat."
+      ],
+      "say": "I'm learning what a toy is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its toys are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for toys that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0031c",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 0,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "ball",
+      "sets": [
+       [
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "ball",
+        "color": "yellow"
+       },
+       {
+        "kind": "car",
+        "color": "yellow"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       false
+      ],
+      "lessons": [
+       "This set has an orange cat in it, so {R} got mixed up and said yes to a yellow toy car.",
+       "Every picture in this set is red, so {R} thought that matters, and said no to a yellow ball.",
+       "These balls are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a ball is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its balls are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for balls that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "round",
+      "sets": [
+       [
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "cup",
+         "color": "white"
+        }
+       ],
+       [
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "hat",
+        "color": "red"
+       },
+       {
+        "kind": "ball",
+        "color": "green"
+       },
+       {
+        "kind": "cup",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "green"
+       },
+       {
+        "kind": "box",
+        "color": "blue"
+       },
+       {
+        "kind": "cat",
+        "color": "white"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       false,
+       false,
+       false
+      ],
+      "lessons": [
+       "This set has a white cup in it, so {R} got mixed up and said yes to a red hat.",
+       "Every picture in this set is a fruit, so {R} thought that matters, and said no to a green ball.",
+       "These round things are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what round means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its round things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for round things that are different from each other, and nothing that doesn't belong."
+     }
+    }
+   ],
+   "serial": 31,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0032",
+   "date": "2027-01-10",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "teach-d-0032a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 1,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       1,
+       2
+      ],
+      "star": [
+       3,
+       1
+      ],
+      "rocks": [
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "0",
+       "1",
+       "1"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, right, right. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       2,
+       0
+      ],
+      "star": [
+       1,
+       3
+      ],
+      "rocks": [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "1",
+       "2",
+       "2",
+       "2",
+       "3",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example right, down, down, down, left, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0032b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 2,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "fruit",
+      "sets": [
+       [
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "dog",
+         "color": "white"
+        }
+       ],
+       [
+        {
+         "kind": "banana",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        }
+       ],
+       [
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "cup",
+        "color": "white"
+       },
+       {
+        "kind": "pear",
+        "color": "green"
+       },
+       {
+        "kind": "apple",
+        "color": "yellow"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        false,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       true,
+       true
+      ],
+      "lessons": [
+       "This set has a white dog in it, so {R} got mixed up and said yes to a white cup.",
+       "These fruits are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is orange, so {R} thought that matters, and said no to a green pear."
+      ],
+      "say": "I'm learning what a fruit is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its fruits are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fruits that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "flies",
+      "sets": [
+       [
+        {
+         "kind": "plane",
+         "color": "white"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "butterfly",
+         "color": "blue"
+        },
+        {
+         "kind": "butterfly",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "purple"
+        }
+       ],
+       [
+        {
+         "kind": "car",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "white"
+        },
+        {
+         "kind": "butterfly",
+         "color": "blue"
+        },
+        {
+         "kind": "butterfly",
+         "color": "orange"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "plane",
+        "color": "red"
+       },
+       {
+        "kind": "apple",
+        "color": "yellow"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "red"
+       },
+       {
+        "kind": "bird",
+        "color": "green"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+       ],
+       [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "lessons": [
+       "These things that can fly are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is an animal, so {R} thought that matters, and said no to a red toy plane.",
+       "This set has a red toy car in it, so {R} got mixed up and said yes to a red box."
+      ],
+      "say": "I'm learning which things can fly. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its things that can fly are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for things that can fly that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0032c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 3,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "butterfly",
+        "color": "yellow"
+       },
+       {
+        "kind": "fish",
+        "color": "red"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "cat",
+        "color": "gray"
+       }
+      ],
+      "choices": [
+       "legs4",
+       "animal",
+       "color-red"
+      ],
+      "answer": 0,
+      "texts": [
+       "Does it have four legs?",
+       "Is it an animal?",
+       "Is it red?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Does it have four legs?\" leaves 2 pictures, yes or no. \"Is it red?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "cup",
+        "color": "yellow"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "ball",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       [
+        "color-orange",
+        "color-yellow"
+       ],
+       [
+        "color-orange",
+        "round"
+       ],
+       [
+        "toy",
+        "round"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it orange? Then: is it yellow?",
+       "Is it orange? Then: is it round?",
+       "Is it a toy? Then: is it round?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it orange? Then: is it round?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0032d",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 0,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "n": 3
+       },
+       {
+        "n": 4
+       },
+       {
+        "n": 5
+       },
+       {
+        "n": 6
+       },
+       {
+        "n": 7
+       }
+      ],
+      "choices": [
+       {
+        "n": 9
+       },
+       {
+        "n": 8
+       },
+       {
+        "n": 7
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "grow",
+       "step": 1
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "Each number is 1 more than the one before. 7 + 1 = 8.",
+      "hint": "How much does it change each time?"
+     },
+     "big": {
+      "row": [
+       {
+        "n": 50
+       },
+       {
+        "n": 45
+       },
+       {
+        "n": 40
+       },
+       {
+        "n": 35
+       },
+       {
+        "n": 30
+       }
+      ],
+      "choices": [
+       {
+        "n": 25
+       },
+       {
+        "n": 27
+       },
+       {
+        "n": 24
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "down",
+       "step": 5
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 5 less than the one before. 30 − 5 = 25.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0032e",
+     "label": "Break it into steps",
+     "concept": "steps",
+     "kind": "steps",
+     "robot": 1,
+     "moral": "A big job is easier in small steps, in the right order.",
+     "early": {
+      "job": "plant",
+      "shown": [
+       1,
+       3,
+       0
+      ],
+      "answer": [
+       0,
+       1,
+       3
+      ],
+      "labels": {
+       "0": "Dig a hole",
+       "1": "Drop in a seed",
+       "3": "Water it"
+      },
+      "say": "Let's plant a flower! The steps are mixed up.",
+      "ask": "Tap them in order: first, next, last.",
+      "why": "First: dig a hole. Next: drop in a seed. Last: water it.",
+      "hint": "What has to happen first, before anything else can?"
+     },
+     "big": {
+      "job": "plant",
+      "shown": [
+       3,
+       2,
+       1,
+       0
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "labels": {
+       "0": "Dig a hole",
+       "1": "Drop in a seed",
+       "2": "Cover it with dirt",
+       "3": "Water it"
+      },
+      "say": "Let's plant a flower! The steps are mixed up.",
+      "ask": "Tap the cards in the order you would do them.",
+      "why": "First: dig a hole. Next: drop in a seed. Then: cover it with dirt. Last: water it.",
+      "hint": "What has to happen first, before anything else can?"
+     }
+    }
+   ],
+   "serial": 32,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0033",
+   "date": "2027-01-11",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Say it clearly",
+   "parts": [
+    {
+     "id": "teach-d-0033a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 2,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       2,
+       1
+      ],
+      "star": [
+       0,
+       2
+      ],
+      "rocks": [
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "2",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: down, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       1,
+       0
+      ],
+      "star": [
+       3,
+       4
+      ],
+      "rocks": [
+       [
+        3,
+        2
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "fewest": true,
+      "best": 8,
+      "solution": [
+       "1",
+       "1",
+       "1",
+       "2",
+       "2",
+       "2",
+       "2",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 8 steps.",
+      "why": "The shortest way is 8 steps, for example right, right, right, down, down, down, down, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0033b",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 3,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       0,
+       3
+      ],
+      "star": [
+       3,
+       3
+      ],
+      "rocks": [
+       [
+        0,
+        1
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "1",
+       "1",
+       "1"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: right, right, right. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       4,
+       1
+      ],
+      "star": [
+       2,
+       3
+      ],
+      "rocks": [
+       [
+        3,
+        3
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "2",
+       "2",
+       "2",
+       "3",
+       "3",
+       "0"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example down, down, down, left, left, up. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0033c",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 0,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       3
+      ],
+      "star": [
+       0,
+       3
+      ],
+      "rocks": [
+       [
+        3,
+        1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "3",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: left, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       0
+      ],
+      "star": [
+       0,
+       2
+      ],
+      "rocks": [
+       [
+        4,
+        3
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "1",
+       "1",
+       "2",
+       "2",
+       "3",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example right, right, down, down, left, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    }
+   ],
+   "serial": 33,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0034",
+   "date": "2027-01-12",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Teach the robot",
+   "parts": [
+    {
+     "id": "teach-d-0034a",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 1,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "red",
+      "sets": [
+       [
+        {
+         "kind": "hat",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "cup",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "hat",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "car",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "cup",
+        "color": "red"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       },
+       {
+        "kind": "ball",
+        "color": "blue"
+       },
+       {
+        "kind": "pear",
+        "color": "yellow"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        false,
+        true
+       ],
+       [
+        true,
+        true,
+        false,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       false,
+       false
+      ],
+      "lessons": [
+       "This set has a yellow cup in it, so {R} got mixed up and said yes to a yellow pear.",
+       "These red things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is a toy, so {R} thought that matters, and said no to a red cup."
+      ],
+      "say": "I'm learning what red means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its red things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for red things that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "legs4",
+      "sets": [
+       [
+        {
+         "kind": "rabbit",
+         "color": "white"
+        },
+        {
+         "kind": "rabbit",
+         "color": "white"
+        },
+        {
+         "kind": "rabbit",
+         "color": "white"
+        },
+        {
+         "kind": "rabbit",
+         "color": "white"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "brown"
+        },
+        {
+         "kind": "dog",
+         "color": "brown"
+        },
+        {
+         "kind": "rabbit",
+         "color": "gray"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "black"
+        },
+        {
+         "kind": "fish",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "brown"
+        },
+        {
+         "kind": "dog",
+         "color": "brown"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "fish",
+        "color": "green"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "fish",
+        "color": "yellow"
+       },
+       {
+        "kind": "dog",
+        "color": "black"
+       },
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "dog",
+        "color": "gray"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+       ],
+       [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       true,
+       true,
+       true
+      ],
+      "lessons": [
+       "Every picture in this set is a rabbit, so {R} thought that matters, and said no to a black dog.",
+       "These things with four legs are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has an orange fish in it, so {R} got mixed up and said yes to a green fish."
+      ],
+      "say": "I'm learning which things have four legs. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its things with four legs are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for things with four legs that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0034b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 2,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "yellow",
+      "sets": [
+       [
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "pear",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "hat",
+         "color": "green"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "car",
+        "color": "yellow"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       },
+       {
+        "kind": "bird",
+        "color": "green"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       false,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is a butterfly, so {R} thought that matters, and said no to a yellow toy car.",
+       "These yellow things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a green hat in it, so {R} got mixed up and said yes to a green bird."
+      ],
+      "say": "I'm learning what yellow means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its yellow things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for yellow things that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "blue",
+      "sets": [
+       [
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "butterfly",
+         "color": "blue"
+        },
+        {
+         "kind": "box",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "car",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "plane",
+         "color": "white"
+        },
+        {
+         "kind": "box",
+         "color": "blue"
+        },
+        {
+         "kind": "butterfly",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "hat",
+        "color": "blue"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "car",
+        "color": "green"
+       },
+       {
+        "kind": "cup",
+        "color": "blue"
+       },
+       {
+        "kind": "hat",
+        "color": "green"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       false,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is a fish, so {R} thought that matters, and said no to a blue hat.",
+       "These blue things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a white toy plane in it, so {R} got mixed up and said yes to a yellow banana."
+      ],
+      "say": "I'm learning what blue means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its blue things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for blue things that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0034c",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 3,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "cat",
+      "sets": [
+       [
+        {
+         "kind": "banana",
+         "color": "yellow"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "white"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "brown"
+        },
+        {
+         "kind": "cat",
+         "color": "brown"
+        },
+        {
+         "kind": "cat",
+         "color": "brown"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "cat",
+         "color": "white"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "box",
+        "color": "blue"
+       },
+       {
+        "kind": "dog",
+        "color": "yellow"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        true,
+        false,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "lessons": [
+       "This set has a yellow banana in it, so {R} got mixed up and said yes to a blue box.",
+       "Every picture in this set is brown, so {R} thought that matters, and said no to a black cat.",
+       "These cats are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a cat is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its cats are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for cats that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "fruit",
+      "sets": [
+       [
+        {
+         "kind": "pear",
+         "color": "yellow"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "banana",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "banana",
+         "color": "yellow"
+        },
+        {
+         "kind": "pear",
+         "color": "green"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "apple",
+        "color": "green"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "dog",
+        "color": "gray"
+       },
+       {
+        "kind": "apple",
+        "color": "yellow"
+       },
+       {
+        "kind": "cup",
+        "color": "white"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+       ],
+       [
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       false,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is yellow, so {R} thought that matters, and said no to a green apple.",
+       "This set has a blue toy car in it, so {R} got mixed up and said yes to an orange carrot.",
+       "These fruits are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a fruit is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its fruits are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fruits that are different from each other, and nothing that doesn't belong."
+     }
+    }
+   ],
+   "serial": 34,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0035",
+   "date": "2027-01-13",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Ask a good question",
+   "parts": [
+    {
+     "id": "teach-d-0035a",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 0,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "rabbit",
+        "color": "white"
+       },
+       {
+        "kind": "dog",
+        "color": "black"
+       },
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       }
+      ],
+      "choices": [
+       "animal",
+       "color-black",
+       "color-blue"
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it an animal?",
+       "Is it black?",
+       "Is it blue?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it black?\" leaves 2 pictures, yes or no. \"Is it blue?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "hat",
+        "color": "red"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "orange",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       [
+        "color-red",
+        "color-orange"
+       ],
+       [
+        "animal",
+        "legs"
+       ],
+       [
+        "animal",
+        "color-orange"
+       ]
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it red? Then: is it orange?",
+       "Is it an animal? Then: does it have legs?",
+       "Is it an animal? Then: is it orange?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: is it orange?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0035b",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 1,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "fish",
+        "color": "yellow"
+       },
+       {
+        "kind": "butterfly",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       "color-gray",
+       "flies",
+       "animal"
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it gray?",
+       "Can it fly?",
+       "Is it an animal?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Can it fly?\" leaves 2 pictures, yes or no. \"Is it gray?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "car",
+        "color": "yellow"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       [
+        "color-yellow",
+        "toy"
+       ],
+       [
+        "color-yellow",
+        "color-blue"
+       ],
+       [
+        "animal",
+        "toy"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it yellow? Then: is it a toy?",
+       "Is it yellow? Then: is it blue?",
+       "Is it an animal? Then: is it a toy?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it yellow? Then: is it a toy?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0035c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 2,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "butterfly",
+        "color": "purple"
+       },
+       {
+        "kind": "dog",
+        "color": "gray"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       "color-blue",
+       "color-gray",
+       "animal"
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it blue?",
+       "Is it gray?",
+       "Is it an animal?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it gray?\" leaves 2 pictures, yes or no. \"Is it blue?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       [
+        "color-black",
+        "color-blue"
+       ],
+       [
+        "animal",
+        "color-blue"
+       ],
+       [
+        "animal",
+        "legs"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it black? Then: is it blue?",
+       "Is it an animal? Then: is it blue?",
+       "Is it an animal? Then: does it have legs?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: is it blue?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    }
+   ],
+   "serial": 35,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0036",
+   "date": "2027-01-14",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "What’s the rule?",
+   "parts": [
+    {
+     "id": "teach-d-0036a",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 3,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "triangle",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "triangle",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "triangle",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "circle",
+         "color": "blue"
+        },
+        {
+         "shape": "triangle",
+         "color": "blue"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats blue circle and blue triangle. So next comes blue triangle.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 2
+       },
+       {
+        "n": 3
+       },
+       {
+        "n": 8
+       },
+       {
+        "n": 9
+       },
+       {
+        "n": 14
+       },
+       {
+        "n": 15
+       }
+      ],
+      "choices": [
+       {
+        "n": 21
+       },
+       {
+        "n": 19
+       },
+       {
+        "n": 20
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "alternate",
+       "a": 1,
+       "b": 5
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 1, then 5, then 1, then 5. Next it adds 5: 20.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0036b",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 0,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "circle",
+        "color": "purple"
+       },
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "circle",
+        "color": "purple"
+       },
+       {
+        "shape": "star",
+        "color": "purple"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "red"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "purple"
+        },
+        {
+         "shape": "star",
+         "color": "purple"
+        },
+        {
+         "shape": "circle",
+         "color": "purple"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats purple star, purple star and purple circle. So next comes purple star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "shape": "circle",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "square",
+        "color": "green"
+       },
+       {
+        "shape": "circle",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "green"
+       },
+       {
+        "shape": "circle",
+        "color": "yellow"
+       },
+       {
+        "shape": "circle",
+        "color": "red"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "pair",
+       "colors": [
+        "yellow",
+        "green"
+       ],
+       "shapes": [
+        "circle",
+        "star",
+        "square"
+       ]
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Two rules at once: the colors go yellow, green, and the shapes go circle, star, square. Next: green star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     }
+    },
+    {
+     "id": "teach-d-0036c",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 1,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "triangle",
+        "color": "purple"
+       },
+       {
+        "shape": "triangle",
+        "color": "purple"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "triangle",
+        "color": "purple"
+       },
+       {
+        "shape": "triangle",
+        "color": "purple"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "triangle",
+        "color": "purple"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "triangle",
+        "color": "purple"
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "triangle",
+         "color": "purple"
+        },
+        {
+         "shape": "triangle",
+         "color": "purple"
+        },
+        {
+         "shape": "heart",
+         "color": "blue"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats purple triangle, purple triangle and blue heart. So next comes purple triangle.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 7
+       },
+       {
+        "n": 11
+       },
+       {
+        "n": 14
+       },
+       {
+        "n": 18
+       },
+       {
+        "n": 21
+       },
+       {
+        "n": 25
+       }
+      ],
+      "choices": [
+       {
+        "n": 30
+       },
+       {
+        "n": 27
+       },
+       {
+        "n": 28
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "alternate",
+       "a": 4,
+       "b": 3
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 4, then 3, then 4, then 3. Next it adds 3: 28.",
+      "hint": "How much does it change each time?"
+     }
+    }
+   ],
+   "serial": 36,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0037",
+   "date": "2027-01-15",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Ask a good question",
+   "parts": [
+    {
+     "id": "teach-d-0037a",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 2,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "rabbit",
+        "color": "white"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "cat",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       "color-purple",
+       "animal",
+       "legs4"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it purple?",
+       "Is it an animal?",
+       "Does it have four legs?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Does it have four legs?\" leaves 2 pictures, yes or no. \"Is it purple?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "bird",
+        "color": "yellow"
+       },
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       [
+        "flies",
+        "color-yellow"
+       ],
+       [
+        "animal",
+        "color-yellow"
+       ],
+       [
+        "animal",
+        "legs"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Can it fly? Then: is it yellow?",
+       "Is it an animal? Then: is it yellow?",
+       "Is it an animal? Then: does it have legs?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: is it yellow?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0037b",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 3,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "bird",
+        "color": "red"
+       },
+       {
+        "kind": "fish",
+        "color": "yellow"
+       },
+       {
+        "kind": "dog",
+        "color": "black"
+       }
+      ],
+      "choices": [
+       "legs4",
+       "animal",
+       "color-yellow"
+      ],
+      "answer": 0,
+      "texts": [
+       "Does it have four legs?",
+       "Is it an animal?",
+       "Is it yellow?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Does it have four legs?\" leaves 2 pictures, yes or no. \"Is it yellow?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "cup",
+        "color": "red"
+       },
+       {
+        "kind": "ball",
+        "color": "red"
+       },
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       [
+        "color-red",
+        "round"
+       ],
+       [
+        "fruit",
+        "round"
+       ],
+       [
+        "color-red",
+        "color-orange"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it red? Then: is it round?",
+       "Is it a fruit? Then: is it round?",
+       "Is it red? Then: is it orange?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it red? Then: is it round?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0037c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 0,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "fish",
+        "color": "green"
+       },
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "dog",
+        "color": "black"
+       }
+      ],
+      "choices": [
+       "color-green",
+       "animal",
+       "flies"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it green?",
+       "Is it an animal?",
+       "Can it fly?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Can it fly?\" leaves 2 pictures, yes or no. \"Is it green?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "hat",
+        "color": "blue"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "butterfly",
+        "color": "blue"
+       },
+       {
+        "kind": "plane",
+        "color": "red"
+       }
+      ],
+      "choices": [
+       [
+        "animal",
+        "color-blue"
+       ],
+       [
+        "animal",
+        "legs"
+       ],
+       [
+        "color-red",
+        "color-blue"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it an animal? Then: is it blue?",
+       "Is it an animal? Then: does it have legs?",
+       "Is it red? Then: is it blue?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: is it blue?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    }
+   ],
+   "serial": 37,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0038",
+   "date": "2027-01-16",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "What’s the rule?",
+   "parts": [
+    {
+     "id": "teach-d-0038a",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 1,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "n": 6
+       },
+       {
+        "n": 7
+       },
+       {
+        "n": 8
+       },
+       {
+        "n": 9
+       },
+       {
+        "n": 10
+       }
+      ],
+      "choices": [
+       {
+        "n": 12
+       },
+       {
+        "n": 11
+       },
+       {
+        "n": 10
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "grow",
+       "step": 1
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "Each number is 1 more than the one before. 10 + 1 = 11.",
+      "hint": "How much does it change each time?"
+     },
+     "big": {
+      "row": [
+       {
+        "shape": "circle",
+        "color": "yellow"
+       },
+       {
+        "shape": "square",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "green"
+       },
+       {
+        "shape": "circle",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "square",
+        "color": "green"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "pair",
+       "colors": [
+        "yellow",
+        "green"
+       ],
+       "shapes": [
+        "circle",
+        "square",
+        "star"
+       ]
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Two rules at once: the colors go yellow, green, and the shapes go circle, square, star. Next: green square.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     }
+    },
+    {
+     "id": "teach-d-0038b",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 2,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "circle",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "circle",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "circle",
+        "color": "red"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "red"
+        },
+        {
+         "shape": "star",
+         "color": "red"
+        },
+        {
+         "shape": "circle",
+         "color": "orange"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats red star, red star and orange circle. So next comes red star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 8
+       },
+       {
+        "n": 9
+       },
+       {
+        "n": 13
+       },
+       {
+        "n": 14
+       },
+       {
+        "n": 18
+       },
+       {
+        "n": 19
+       }
+      ],
+      "choices": [
+       {
+        "n": 20
+       },
+       {
+        "n": 23
+       },
+       {
+        "n": 22
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "alternate",
+       "a": 1,
+       "b": 4
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 1, then 4, then 1, then 4. Next it adds 4: 23.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0038c",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 3,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "triangle",
+        "color": "green"
+       },
+       {
+        "shape": "heart",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "purple"
+       },
+       {
+        "shape": "triangle",
+        "color": "green"
+       },
+       {
+        "shape": "heart",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "purple"
+       },
+       {
+        "shape": "triangle",
+        "color": "green"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "heart",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "purple"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "triangle",
+         "color": "green"
+        },
+        {
+         "shape": "heart",
+         "color": "orange"
+        },
+        {
+         "shape": "circle",
+         "color": "purple"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats green triangle, orange heart and purple circle. So next comes orange heart.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 10
+       },
+       {
+        "n": 12
+       },
+       {
+        "n": 15
+       },
+       {
+        "n": 17
+       },
+       {
+        "n": 20
+       },
+       {
+        "n": 22
+       }
+      ],
+      "choices": [
+       {
+        "n": 24
+       },
+       {
+        "n": 25
+       },
+       {
+        "n": 27
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "alternate",
+       "a": 2,
+       "b": 3
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 2, then 3, then 2, then 3. Next it adds 3: 25.",
+      "hint": "How much does it change each time?"
+     }
+    }
+   ],
+   "serial": 38,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0039",
+   "date": "2027-01-17",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "teach-d-0039a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 0,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       2,
+       3
+      ],
+      "star": [
+       3,
+       0
+      ],
+      "rocks": [
+       [
+        0,
+        3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "fewest": false,
+      "best": 4,
+      "solution": [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, up, up, right. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       4,
+       3
+      ],
+      "star": [
+       1,
+       4
+      ],
+      "rocks": [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "0",
+       "3",
+       "3",
+       "2",
+       "2",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example up, left, left, down, down, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0039b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 1,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "dog",
+      "sets": [
+       [
+        {
+         "kind": "dog",
+         "color": "brown"
+        },
+        {
+         "kind": "dog",
+         "color": "brown"
+        },
+        {
+         "kind": "dog",
+         "color": "brown"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "yellow"
+        },
+        {
+         "kind": "dog",
+         "color": "black"
+        },
+        {
+         "kind": "dog",
+         "color": "white"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "black"
+        },
+        {
+         "kind": "cup",
+         "color": "blue"
+        },
+        {
+         "kind": "dog",
+         "color": "white"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "pear",
+        "color": "green"
+       },
+       {
+        "kind": "dog",
+        "color": "gray"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "cat",
+        "color": "orange"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is brown, so {R} thought that matters, and said no to a gray dog.",
+       "These dogs are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a blue cup in it, so {R} got mixed up and said yes to a green pear."
+      ],
+      "say": "I'm learning what a dog is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its dogs are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for dogs that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "red",
+      "sets": [
+       [
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "car",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "car",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "cup",
+        "color": "red"
+       },
+       {
+        "kind": "ball",
+        "color": "red"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       false,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is a fish, so {R} thought that matters, and said no to a red cup.",
+       "This set has an orange cat in it, so {R} got mixed up and said yes to a purple bird.",
+       "These red things are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what red means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its red things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for red things that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0039c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 2,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "butterfly",
+        "color": "yellow"
+       },
+       {
+        "kind": "fish",
+        "color": "orange"
+       },
+       {
+        "kind": "bird",
+        "color": "yellow"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       }
+      ],
+      "choices": [
+       "color-yellow",
+       "animal",
+       "color-gray"
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it yellow?",
+       "Is it an animal?",
+       "Is it gray?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it yellow?\" leaves 2 pictures, yes or no. \"Is it gray?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "butterfly",
+        "color": "purple"
+       },
+       {
+        "kind": "box",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "car",
+        "color": "green"
+       }
+      ],
+      "choices": [
+       [
+        "animal",
+        "color-blue"
+       ],
+       [
+        "color-purple",
+        "color-blue"
+       ],
+       [
+        "animal",
+        "flies"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it an animal? Then: is it blue?",
+       "Is it purple? Then: is it blue?",
+       "Is it an animal? Then: can it fly?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: is it blue?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0039d",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 3,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "heart",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "circle",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "heart",
+        "color": "orange"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "heart",
+         "color": "orange"
+        },
+        {
+         "shape": "circle",
+         "color": "orange"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats orange heart and orange circle. So next comes orange circle.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 8
+       },
+       {
+        "n": 11
+       },
+       {
+        "n": 15
+       },
+       {
+        "n": 18
+       },
+       {
+        "n": 22
+       },
+       {
+        "n": 25
+       }
+      ],
+      "choices": [
+       {
+        "n": 29
+       },
+       {
+        "n": 30
+       },
+       {
+        "n": 25
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "alternate",
+       "a": 3,
+       "b": 4
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 3, then 4, then 3, then 4. Next it adds 4: 29.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0039e",
+     "label": "Break it into steps",
+     "concept": "steps",
+     "kind": "steps",
+     "robot": 0,
+     "moral": "A big job is easier in small steps, in the right order.",
+     "early": {
+      "job": "hands",
+      "shown": [
+       4,
+       3,
+       1
+      ],
+      "answer": [
+       1,
+       3,
+       4
+      ],
+      "labels": {
+       "1": "Rub on soap",
+       "3": "Rinse off the bubbles",
+       "4": "Dry them with a towel"
+      },
+      "say": "Let's wash our hands! The steps are mixed up.",
+      "ask": "Tap them in order: first, next, last.",
+      "why": "First: rub on soap. Next: rinse off the bubbles. Last: dry them with a towel.",
+      "hint": "What has to happen first, before anything else can?"
+     },
+     "big": {
+      "job": "hands",
+      "shown": [
+       0,
+       3,
+       4,
+       2,
+       1
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "labels": {
+       "0": "Wet your hands",
+       "1": "Rub on soap",
+       "2": "Scrub until it bubbles",
+       "3": "Rinse off the bubbles",
+       "4": "Dry them with a towel"
+      },
+      "say": "Let's wash our hands! The steps are mixed up.",
+      "ask": "Tap the cards in the order you would do them.",
+      "why": "First: wet your hands. Next: rub on soap. Then: scrub until it bubbles. Then: rinse off the bubbles. Last: dry them with a towel.",
+      "hint": "What has to happen first, before anything else can?"
+     }
+    }
+   ],
+   "serial": 39,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0040",
+   "date": "2027-01-18",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Say it clearly",
+   "parts": [
+    {
+     "id": "teach-d-0040a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 1,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       0
+      ],
+      "star": [
+       1,
+       1
+      ],
+      "rocks": [
+       [
+        2,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "2",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: down, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       4,
+       0
+      ],
+      "star": [
+       0,
+       0
+      ],
+      "rocks": [
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "2",
+       "3",
+       "3",
+       "3",
+       "3",
+       "0"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example down, left, left, left, left, up. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0040b",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 2,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       1,
+       1
+      ],
+      "star": [
+       3,
+       3
+      ],
+      "rocks": [
+       [
+        0,
+        2
+       ]
+      ],
+      "fewest": false,
+      "best": 4,
+      "solution": [
+       "1",
+       "1",
+       "2",
+       "2"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: right, right, down, down. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       4,
+       3
+      ],
+      "star": [
+       0,
+       3
+      ],
+      "rocks": [
+       [
+        3,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "0",
+       "3",
+       "3",
+       "3",
+       "3",
+       "2"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example up, left, left, left, left, down. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0040c",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 3,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       2
+      ],
+      "star": [
+       0,
+       2
+      ],
+      "rocks": [
+       [
+        2,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "3",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: left, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       4
+      ],
+      "star": [
+       4,
+       4
+      ],
+      "rocks": [
+       [
+        4,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "0",
+       "1",
+       "1",
+       "1",
+       "1",
+       "2"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example up, right, right, right, right, down. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    }
+   ],
+   "serial": 40,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0041",
+   "date": "2027-01-19",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Teach the robot",
+   "parts": [
+    {
+     "id": "teach-d-0041a",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 0,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "bird",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "green"
+        },
+        {
+         "kind": "bird",
+         "color": "green"
+        },
+        {
+         "kind": "bird",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "hat",
+        "color": "green"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "bird",
+        "color": "yellow"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "mixed",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        false,
+        true,
+        false,
+        true
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       true
+      ],
+      "lessons": [
+       "These birds are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a blue toy car in it, so {R} got mixed up and said yes to a green hat.",
+       "Every picture in this set is green, so {R} thought that matters, and said no to a purple bird."
+      ],
+      "say": "I'm learning what a bird is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its birds are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for birds that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "animal",
+      "sets": [
+       [
+        {
+         "kind": "rabbit",
+         "color": "gray"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "cat",
+         "color": "white"
+        },
+        {
+         "kind": "butterfly",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "dog",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "butterfly",
+         "color": "orange"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "cat",
+         "color": "white"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "cup",
+        "color": "yellow"
+       },
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "dog",
+        "color": "brown"
+       },
+       {
+        "kind": "apple",
+        "color": "red"
+       },
+       {
+        "kind": "plane",
+        "color": "white"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       true,
+       true,
+       false,
+       false
+      ],
+      "lessons": [
+       "These animals are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is yellow, so {R} thought that matters, and said no to a brown rabbit.",
+       "This set has a red toy plane in it, so {R} got mixed up and said yes to a yellow cup."
+      ],
+      "say": "I'm learning what an animal is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its animals are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for animals that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0041b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 1,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "fish",
+      "sets": [
+       [
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "green"
+        },
+        {
+         "kind": "fish",
+         "color": "green"
+        },
+        {
+         "kind": "fish",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "fish",
+        "color": "orange"
+       },
+       {
+        "kind": "pear",
+        "color": "green"
+       },
+       {
+        "kind": "cup",
+        "color": "red"
+       },
+       {
+        "kind": "dog",
+        "color": "yellow"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "mixed",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "lessons": [
+       "These fish are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a yellow apple in it, so {R} got mixed up and said yes to a green pear.",
+       "Every picture in this set is green, so {R} thought that matters, and said no to an orange fish."
+      ],
+      "say": "I'm learning what a fish is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its fish are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fish that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "toy",
+      "sets": [
+       [
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "car",
+         "color": "red"
+        },
+        {
+         "kind": "car",
+         "color": "green"
+        },
+        {
+         "kind": "car",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "gray"
+        },
+        {
+         "kind": "plane",
+         "color": "white"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "plane",
+         "color": "white"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "ball",
+        "color": "green"
+       },
+       {
+        "kind": "fish",
+        "color": "orange"
+       },
+       {
+        "kind": "hat",
+        "color": "black"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "ball",
+        "color": "red"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        true,
+        true,
+        false,
+        false,
+        false,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       false,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "Every picture in this set is a toy car, so {R} thought that matters, and said no to a blue toy plane.",
+       "This set has a gray dog in it, so {R} got mixed up and said yes to an orange fish.",
+       "These toys are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a toy is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its toys are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for toys that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0041c",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 2,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "ball",
+      "sets": [
+       [
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "cup",
+        "color": "red"
+       },
+       {
+        "kind": "apple",
+        "color": "green"
+       },
+       {
+        "kind": "dog",
+        "color": "white"
+       },
+       {
+        "kind": "ball",
+        "color": "orange"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "This set has a blue bird in it, so {R} got mixed up and said yes to a red cup.",
+       "These balls are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is yellow, so {R} thought that matters, and said no to an orange ball."
+      ],
+      "say": "I'm learning what a ball is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its balls are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for balls that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "round",
+      "sets": [
+       [
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "rabbit",
+         "color": "gray"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        }
+       ],
+       [
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "hat",
+        "color": "green"
+       },
+       {
+        "kind": "box",
+        "color": "blue"
+       },
+       {
+        "kind": "hat",
+        "color": "black"
+       },
+       {
+        "kind": "ball",
+        "color": "yellow"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "mixed",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+       ],
+       [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "These round things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a gray rabbit in it, so {R} got mixed up and said yes to a green hat.",
+       "Every picture in this set is a fruit, so {R} thought that matters, and said no to a yellow ball."
+      ],
+      "say": "I'm learning what round means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its round things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for round things that are different from each other, and nothing that doesn't belong."
+     }
+    }
+   ],
+   "serial": 41,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0042",
+   "date": "2027-01-20",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Ask a good question",
+   "parts": [
+    {
+     "id": "teach-d-0042a",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 3,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "dog",
+        "color": "gray"
+       },
+       {
+        "kind": "cat",
+        "color": "white"
+       },
+       {
+        "kind": "fish",
+        "color": "green"
+       },
+       {
+        "kind": "bird",
+        "color": "green"
+       }
+      ],
+      "choices": [
+       "legs4",
+       "color-white",
+       "animal"
+      ],
+      "answer": 0,
+      "texts": [
+       "Does it have four legs?",
+       "Is it white?",
+       "Is it an animal?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Does it have four legs?\" leaves 2 pictures, yes or no. \"Is it white?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "hat",
+        "color": "black"
+       },
+       {
+        "kind": "dog",
+        "color": "black"
+       },
+       {
+        "kind": "apple",
+        "color": "red"
+       },
+       {
+        "kind": "butterfly",
+        "color": "purple"
+       }
+      ],
+      "choices": [
+       [
+        "animal",
+        "legs"
+       ],
+       [
+        "flies",
+        "color-black"
+       ],
+       [
+        "animal",
+        "color-black"
+       ]
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it an animal? Then: does it have legs?",
+       "Can it fly? Then: is it black?",
+       "Is it an animal? Then: is it black?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: is it black?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0042b",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 0,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "cat",
+        "color": "brown"
+       },
+       {
+        "kind": "butterfly",
+        "color": "yellow"
+       },
+       {
+        "kind": "fish",
+        "color": "red"
+       },
+       {
+        "kind": "bird",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       "animal",
+       "color-yellow",
+       "flies"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it an animal?",
+       "Is it yellow?",
+       "Can it fly?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Can it fly?\" leaves 2 pictures, yes or no. \"Is it yellow?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "red"
+       },
+       {
+        "kind": "car",
+        "color": "green"
+       },
+       {
+        "kind": "hat",
+        "color": "green"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       [
+        "color-green",
+        "toy"
+       ],
+       [
+        "color-green",
+        "flies"
+       ],
+       [
+        "color-red",
+        "toy"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it green? Then: is it a toy?",
+       "Is it green? Then: can it fly?",
+       "Is it red? Then: is it a toy?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it green? Then: is it a toy?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0042c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 1,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "dog",
+        "color": "black"
+       },
+       {
+        "kind": "fish",
+        "color": "yellow"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "rabbit",
+        "color": "white"
+       }
+      ],
+      "choices": [
+       "animal",
+       "flies",
+       "legs4"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it an animal?",
+       "Can it fly?",
+       "Does it have four legs?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Does it have four legs?\" leaves 2 pictures, yes or no. \"Can it fly?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       },
+       {
+        "kind": "plane",
+        "color": "red"
+       },
+       {
+        "kind": "fish",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       [
+        "color-blue",
+        "flies"
+       ],
+       [
+        "color-red",
+        "flies"
+       ],
+       [
+        "color-red",
+        "animal"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it blue? Then: can it fly?",
+       "Is it red? Then: can it fly?",
+       "Is it red? Then: is it an animal?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it red? Then: can it fly?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    }
+   ],
+   "serial": 42,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0043",
+   "date": "2027-01-21",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "What’s the rule?",
+   "parts": [
+    {
+     "id": "teach-d-0043a",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 2,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "heart",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "heart",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "heart",
+        "color": "green"
+       },
+       {
+        "shape": "circle",
+        "color": "red"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "yellow"
+        },
+        {
+         "shape": "star",
+         "color": "yellow"
+        },
+        {
+         "shape": "heart",
+         "color": "green"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats yellow star, yellow star and green heart. So next comes yellow star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 50
+       },
+       {
+        "n": 46
+       },
+       {
+        "n": 42
+       },
+       {
+        "n": 38
+       },
+       {
+        "n": 34
+       }
+      ],
+      "choices": [
+       {
+        "n": 32
+       },
+       {
+        "n": 29
+       },
+       {
+        "n": 30
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "down",
+       "step": 4
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 4 less than the one before. 34 − 4 = 30.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0043b",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 3,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "orange"
+        },
+        {
+         "shape": "heart",
+         "color": "yellow"
+        },
+        {
+         "shape": "square",
+         "color": "yellow"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats orange star, yellow heart and yellow square. So next comes yellow heart.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 9
+       },
+       {
+        "n": 17
+       },
+       {
+        "n": 25
+       },
+       {
+        "n": 33
+       },
+       {
+        "n": 41
+       }
+      ],
+      "choices": [
+       {
+        "n": 41
+       },
+       {
+        "n": 48
+       },
+       {
+        "n": 49
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "grow",
+       "step": 8
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 8 more than the one before. 41 + 8 = 49.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0043c",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 0,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "heart",
+         "color": "blue"
+        },
+        {
+         "shape": "square",
+         "color": "orange"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats blue heart and orange square. So next comes orange square.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "yellow"
+       },
+       {
+        "shape": "triangle",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "circle",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "triangle",
+        "color": "blue"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "pair",
+       "colors": [
+        "blue",
+        "yellow"
+       ],
+       "shapes": [
+        "star",
+        "circle",
+        "triangle"
+       ]
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Two rules at once: the colors go blue, yellow, and the shapes go star, circle, triangle. Next: yellow circle.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     }
+    }
+   ],
+   "serial": 43,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0044",
+   "date": "2027-01-22",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Say it clearly",
+   "parts": [
+    {
+     "id": "teach-d-0044a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 1,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       2,
+       0
+      ],
+      "star": [
+       1,
+       2
+      ],
+      "rocks": [
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "2",
+       "2",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: down, down, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       3
+      ],
+      "star": [
+       4,
+       2
+      ],
+      "rocks": [
+       [
+        4,
+        0
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "fewest": true,
+      "best": 7,
+      "solution": [
+       "0",
+       "0",
+       "1",
+       "1",
+       "1",
+       "1",
+       "2"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 7 steps.",
+      "why": "The shortest way is 7 steps, for example up, up, right, right, right, right, down. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0044b",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 2,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       1
+      ],
+      "star": [
+       0,
+       3
+      ],
+      "rocks": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 5,
+      "solution": [
+       "2",
+       "2",
+       "3",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: down, down, left, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       2,
+       0
+      ],
+      "star": [
+       0,
+       4
+      ],
+      "rocks": [
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        0
+       ]
+      ],
+      "fewest": true,
+      "best": 8,
+      "solution": [
+       "2",
+       "1",
+       "2",
+       "2",
+       "2",
+       "3",
+       "3",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 8 steps.",
+      "why": "The shortest way is 8 steps, for example down, right, down, down, down, left, left, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0044c",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 3,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       0
+      ],
+      "star": [
+       1,
+       2
+      ],
+      "rocks": [
+       [
+        3,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 4,
+      "solution": [
+       "3",
+       "2",
+       "2",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: left, down, down, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       2,
+       4
+      ],
+      "star": [
+       2,
+       0
+      ],
+      "rocks": [
+       [
+        1,
+        2
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "fewest": true,
+      "best": 8,
+      "solution": [
+       "0",
+       "3",
+       "3",
+       "0",
+       "0",
+       "0",
+       "1",
+       "1"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 8 steps.",
+      "why": "The shortest way is 8 steps, for example up, left, left, up, up, up, right, right. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    }
+   ],
+   "serial": 44,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0045",
+   "date": "2027-01-23",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Ask a good question",
+   "parts": [
+    {
+     "id": "teach-d-0045a",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 0,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "bird",
+        "color": "green"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       "flies",
+       "legs4",
+       "animal"
+      ],
+      "answer": 0,
+      "texts": [
+       "Can it fly?",
+       "Does it have four legs?",
+       "Is it an animal?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Can it fly?\" leaves 2 pictures, yes or no. \"Does it have four legs?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "red"
+       },
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "ball",
+        "color": "yellow"
+       },
+       {
+        "kind": "plane",
+        "color": "white"
+       }
+      ],
+      "choices": [
+       [
+        "flies",
+        "toy"
+       ],
+       [
+        "flies",
+        "round"
+       ],
+       [
+        "color-orange",
+        "toy"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Can it fly? Then: is it a toy?",
+       "Can it fly? Then: is it round?",
+       "Is it orange? Then: is it a toy?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Can it fly? Then: is it a toy?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0045b",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 1,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "green"
+       },
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "cat",
+        "color": "brown"
+       },
+       {
+        "kind": "dog",
+        "color": "gray"
+       }
+      ],
+      "choices": [
+       "animal",
+       "color-green",
+       "color-brown"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it an animal?",
+       "Is it green?",
+       "Is it brown?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it brown?\" leaves 2 pictures, yes or no. \"Is it green?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "ball",
+        "color": "red"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "brown"
+       }
+      ],
+      "choices": [
+       [
+        "animal",
+        "legs"
+       ],
+       [
+        "animal",
+        "flies"
+       ],
+       [
+        "color-orange",
+        "flies"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it an animal? Then: does it have legs?",
+       "Is it an animal? Then: can it fly?",
+       "Is it orange? Then: can it fly?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: can it fly?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0045c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 2,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "butterfly",
+        "color": "purple"
+       },
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       }
+      ],
+      "choices": [
+       "animal",
+       "flies",
+       "color-brown"
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it an animal?",
+       "Can it fly?",
+       "Is it brown?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Can it fly?\" leaves 2 pictures, yes or no. \"Is it brown?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "pear",
+        "color": "yellow"
+       },
+       {
+        "kind": "butterfly",
+        "color": "blue"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "plane",
+        "color": "red"
+       }
+      ],
+      "choices": [
+       [
+        "color-yellow",
+        "flies"
+       ],
+       [
+        "color-blue",
+        "flies"
+       ],
+       [
+        "color-blue",
+        "animal"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it yellow? Then: can it fly?",
+       "Is it blue? Then: can it fly?",
+       "Is it blue? Then: is it an animal?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it blue? Then: can it fly?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    }
+   ],
+   "serial": 45,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0046",
+   "date": "2027-01-24",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "teach-d-0046a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 3,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       0,
+       0
+      ],
+      "star": [
+       2,
+       1
+      ],
+      "rocks": [
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "1",
+       "1",
+       "2"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: right, right, down. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       4,
+       2
+      ],
+      "star": [
+       0,
+       1
+      ],
+      "rocks": [
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "fewest": true,
+      "best": 7,
+      "solution": [
+       "0",
+       "3",
+       "0",
+       "3",
+       "3",
+       "3",
+       "2"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 7 steps.",
+      "why": "The shortest way is 7 steps, for example up, left, up, left, left, left, down. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0046b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 0,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "fruit",
+      "sets": [
+       [
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "pear",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "pear",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "apple",
+        "color": "yellow"
+       },
+       {
+        "kind": "box",
+        "color": "blue"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "car",
+        "color": "yellow"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        true,
+        false,
+        true,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "This set has a blue fish in it, so {R} got mixed up and said yes to a blue box.",
+       "These fruits are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is green, so {R} thought that matters, and said no to a yellow apple."
+      ],
+      "say": "I'm learning what a fruit is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its fruits are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fruits that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "flies",
+      "sets": [
+       [
+        {
+         "kind": "butterfly",
+         "color": "blue"
+        },
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "butterfly",
+         "color": "orange"
+        },
+        {
+         "kind": "butterfly",
+         "color": "purple"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "green"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "bird",
+        "color": "yellow"
+       },
+       {
+        "kind": "bird",
+        "color": "orange"
+       },
+       {
+        "kind": "plane",
+        "color": "white"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       true,
+       false,
+       false,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is a butterfly, so {R} thought that matters, and said no to a yellow bird.",
+       "These things that can fly are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has an orange cat in it, so {R} got mixed up and said yes to a blue fish."
+      ],
+      "say": "I'm learning which things can fly. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its things that can fly are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for things that can fly that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0046c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 1,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "pear",
+        "color": "yellow"
+       },
+       {
+        "kind": "car",
+        "color": "yellow"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "ball",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       "color-yellow",
+       "round",
+       "fruit"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it yellow?",
+       "Is it round?",
+       "Is it a fruit?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it a fruit?\" leaves 2 pictures, yes or no. \"Is it round?\" fits just one picture, and \"Is it yellow?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "plane",
+        "color": "red"
+       },
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "ball",
+        "color": "green"
+       }
+      ],
+      "choices": [
+       [
+        "flies",
+        "round"
+       ],
+       [
+        "flies",
+        "toy"
+       ],
+       [
+        "color-red",
+        "toy"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Can it fly? Then: is it round?",
+       "Can it fly? Then: is it a toy?",
+       "Is it red? Then: is it a toy?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Can it fly? Then: is it a toy?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0046d",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 2,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "purple"
+       },
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "purple"
+       },
+       {
+        "shape": "triangle",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "triangle",
+         "color": "orange"
+        },
+        {
+         "shape": "star",
+         "color": "blue"
+        },
+        {
+         "shape": "circle",
+         "color": "purple"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats orange triangle, blue star and purple circle. So next comes blue star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "square",
+        "color": "purple"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "triangle",
+        "color": "purple"
+       },
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "square",
+        "color": "purple"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "pair",
+       "colors": [
+        "yellow",
+        "purple"
+       ],
+       "shapes": [
+        "triangle",
+        "square",
+        "star"
+       ]
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Two rules at once: the colors go yellow, purple, and the shapes go triangle, square, star. Next: purple square.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     }
+    },
+    {
+     "id": "teach-d-0046e",
+     "label": "Break it into steps",
+     "concept": "steps",
+     "kind": "steps",
+     "robot": 3,
+     "moral": "A big job is easier in small steps, in the right order.",
+     "early": {
+      "job": "snowman",
+      "shown": [
+       1,
+       2,
+       0
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "labels": {
+       "0": "Roll a big snowball",
+       "1": "Put a middle ball on top",
+       "2": "Put a small head on top"
+      },
+      "say": "Let's build a snowman! The steps are mixed up.",
+      "ask": "Tap them in order: first, next, last.",
+      "why": "First: roll a big snowball. Next: put a middle ball on top. Last: put a small head on top.",
+      "hint": "What has to happen first, before anything else can?"
+     },
+     "big": {
+      "job": "snowman",
+      "shown": [
+       1,
+       2,
+       0,
+       3
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "labels": {
+       "0": "Roll a big snowball",
+       "1": "Put a middle ball on top",
+       "2": "Put a small head on top",
+       "3": "Give it a face"
+      },
+      "say": "Let's build a snowman! The steps are mixed up.",
+      "ask": "Tap the cards in the order you would do them.",
+      "why": "First: roll a big snowball. Next: put a middle ball on top. Then: put a small head on top. Last: give it a face.",
+      "hint": "What has to happen first, before anything else can?"
+     }
+    }
+   ],
+   "serial": 46,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0047",
+   "date": "2027-01-25",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Say it clearly",
+   "parts": [
+    {
+     "id": "teach-d-0047a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 0,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       3
+      ],
+      "star": [
+       2,
+       0
+      ],
+      "rocks": [
+       [
+        1,
+        1
+       ]
+      ],
+      "fewest": false,
+      "best": 4,
+      "solution": [
+       "0",
+       "0",
+       "0",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, up, up, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       4,
+       1
+      ],
+      "star": [
+       0,
+       0
+      ],
+      "rocks": [
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        0
+       ]
+      ],
+      "fewest": true,
+      "best": 7,
+      "solution": [
+       "2",
+       "3",
+       "3",
+       "0",
+       "0",
+       "3",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 7 steps.",
+      "why": "The shortest way is 7 steps, for example down, left, left, up, up, left, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0047b",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 1,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       0,
+       2
+      ],
+      "star": [
+       2,
+       3
+      ],
+      "rocks": [
+       [
+        2,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "1",
+       "2",
+       "1"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: right, down, right. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       4
+      ],
+      "star": [
+       0,
+       1
+      ],
+      "rocks": [
+       [
+        3,
+        0
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "fewest": true,
+      "best": 7,
+      "solution": [
+       "0",
+       "1",
+       "1",
+       "0",
+       "0",
+       "3",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 7 steps.",
+      "why": "The shortest way is 7 steps, for example up, right, right, up, up, left, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0047c",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 2,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       0,
+       2
+      ],
+      "star": [
+       2,
+       1
+      ],
+      "rocks": [
+       [
+        3,
+        2
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "0",
+       "1",
+       "1"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, right, right. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       2,
+       4
+      ],
+      "star": [
+       0,
+       0
+      ],
+      "rocks": [
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": true,
+      "best": 8,
+      "solution": [
+       "0",
+       "1",
+       "0",
+       "0",
+       "3",
+       "3",
+       "3",
+       "0"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 8 steps.",
+      "why": "The shortest way is 8 steps, for example up, right, up, up, left, left, left, up. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    }
+   ],
+   "serial": 47,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0048",
+   "date": "2027-01-26",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Teach the robot",
+   "parts": [
+    {
+     "id": "teach-d-0048a",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 3,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "red",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "hat",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "car",
+         "color": "red"
+        },
+        {
+         "kind": "car",
+         "color": "red"
+        },
+        {
+         "kind": "car",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "hat",
+         "color": "red"
+        },
+        {
+         "kind": "banana",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "cup",
+        "color": "white"
+       },
+       {
+        "kind": "ball",
+        "color": "blue"
+       },
+       {
+        "kind": "cup",
+        "color": "red"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       true,
+       true
+      ],
+      "lessons": [
+       "These red things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is a toy car, so {R} thought that matters, and said no to a red cup.",
+       "This set has a yellow banana in it, so {R} got mixed up and said yes to a white cup."
+      ],
+      "say": "I'm learning what red means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its red things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for red things that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "legs4",
+      "sets": [
+       [
+        {
+         "kind": "dog",
+         "color": "yellow"
+        },
+        {
+         "kind": "dog",
+         "color": "white"
+        },
+        {
+         "kind": "cup",
+         "color": "red"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "white"
+        },
+        {
+         "kind": "dog",
+         "color": "yellow"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "dog",
+        "color": "brown"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       },
+       {
+        "kind": "cat",
+        "color": "brown"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        false,
+        true,
+        false,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       true,
+       false,
+       true
+      ],
+      "lessons": [
+       "This set has a red cup in it, so {R} got mixed up and said yes to a yellow cup.",
+       "Every picture in this set is gray, so {R} thought that matters, and said no to a brown dog.",
+       "These things with four legs are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning which things have four legs. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its things with four legs are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for things with four legs that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0048b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 0,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "yellow",
+      "sets": [
+       [
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "banana",
+         "color": "yellow"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "cup",
+         "color": "yellow"
+        },
+        {
+         "kind": "fish",
+         "color": "yellow"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "plane",
+        "color": "red"
+       },
+       {
+        "kind": "dog",
+        "color": "yellow"
+       },
+       {
+        "kind": "cup",
+        "color": "white"
+       },
+       {
+        "kind": "car",
+        "color": "yellow"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        false,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       true
+      ],
+      "lessons": [
+       "This set has a blue ball in it, so {R} got mixed up and said yes to a red toy plane.",
+       "Every picture in this set is a fruit, so {R} thought that matters, and said no to a yellow dog.",
+       "These yellow things are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what yellow means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its yellow things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for yellow things that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "blue",
+      "sets": [
+       [
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "car",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "hat",
+         "color": "blue"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "cup",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "cup",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "hat",
+         "color": "blue"
+        },
+        {
+         "kind": "box",
+         "color": "blue"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "butterfly",
+        "color": "blue"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "hat",
+        "color": "black"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "yellow"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       false,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is a toy car, so {R} thought that matters, and said no to a blue butterfly.",
+       "This set has a green apple in it, so {R} got mixed up and said yes to a brown rabbit.",
+       "These blue things are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what blue means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its blue things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for blue things that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0048c",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 1,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "cat",
+      "sets": [
+       [
+        {
+         "kind": "cat",
+         "color": "white"
+        },
+        {
+         "kind": "cat",
+         "color": "brown"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "hat",
+         "color": "red"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        },
+        {
+         "kind": "cat",
+         "color": "white"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "cat",
+        "color": "gray"
+       },
+       {
+        "kind": "fish",
+        "color": "green"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        true,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "These cats are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is orange, so {R} thought that matters, and said no to a gray cat.",
+       "This set has a red hat in it, so {R} got mixed up and said yes to a brown rabbit."
+      ],
+      "say": "I'm learning what a cat is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its cats are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for cats that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "fruit",
+      "sets": [
+       [
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "purple"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "pear",
+         "color": "yellow"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "pear",
+        "color": "green"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "butterfly",
+        "color": "purple"
+       },
+       {
+        "kind": "hat",
+        "color": "red"
+       },
+       {
+        "kind": "cat",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "gray"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       false,
+       false,
+       false,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is red, so {R} thought that matters, and said no to a green pear.",
+       "This set has a purple bird in it, so {R} got mixed up and said yes to a purple butterfly.",
+       "These fruits are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a fruit is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its fruits are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fruits that are different from each other, and nothing that doesn't belong."
+     }
+    }
+   ],
+   "serial": 48,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0049",
+   "date": "2027-01-27",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Ask a good question",
+   "parts": [
+    {
+     "id": "teach-d-0049a",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 2,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "cat",
+        "color": "orange"
+       },
+       {
+        "kind": "bird",
+        "color": "orange"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       "color-orange",
+       "legs4",
+       "flies"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it orange?",
+       "Does it have four legs?",
+       "Can it fly?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Can it fly?\" leaves 2 pictures, yes or no. \"Does it have four legs?\" fits just one picture, and \"Is it orange?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "cup",
+        "color": "blue"
+       },
+       {
+        "kind": "hat",
+        "color": "red"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "red"
+       }
+      ],
+      "choices": [
+       [
+        "animal",
+        "flies"
+       ],
+       [
+        "color-red",
+        "flies"
+       ],
+       [
+        "color-red",
+        "color-blue"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it an animal? Then: can it fly?",
+       "Is it red? Then: can it fly?",
+       "Is it red? Then: is it blue?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it red? Then: can it fly?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0049b",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 3,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "fish",
+        "color": "orange"
+       },
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       "round",
+       "color-orange",
+       "animal"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it round?",
+       "Is it orange?",
+       "Is it an animal?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it an animal?\" leaves 2 pictures, yes or no. \"Is it round?\" fits just one picture, and \"Is it orange?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "dog",
+        "color": "brown"
+       },
+       {
+        "kind": "bird",
+        "color": "orange"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "hat",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       [
+        "animal",
+        "color-orange"
+       ],
+       [
+        "animal",
+        "legs"
+       ],
+       [
+        "flies",
+        "color-orange"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it an animal? Then: is it orange?",
+       "Is it an animal? Then: does it have legs?",
+       "Can it fly? Then: is it orange?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: is it orange?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0049c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 0,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "butterfly",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "orange"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "dog",
+        "color": "gray"
+       }
+      ],
+      "choices": [
+       "color-gray",
+       "color-orange",
+       "animal"
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it gray?",
+       "Is it orange?",
+       "Is it an animal?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it gray?\" leaves 2 pictures, yes or no. \"Is it orange?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "ball",
+        "color": "orange"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       [
+        "round",
+        "color-orange"
+       ],
+       [
+        "round",
+        "toy"
+       ],
+       [
+        "flies",
+        "toy"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it round? Then: is it orange?",
+       "Is it round? Then: is it a toy?",
+       "Can it fly? Then: is it a toy?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it round? Then: is it a toy?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    }
+   ],
+   "serial": 49,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0050",
+   "date": "2027-01-28",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "What’s the rule?",
+   "parts": [
+    {
+     "id": "teach-d-0050a",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 1,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "square",
+        "color": "red"
+       },
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "red"
+       },
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "red"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "red"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "square",
+         "color": "red"
+        },
+        {
+         "shape": "triangle",
+         "color": "orange"
+        },
+        {
+         "shape": "circle",
+         "color": "green"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats red square, orange triangle and green circle. So next comes orange triangle.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 22
+       },
+       {
+        "n": 26
+       },
+       {
+        "n": 30
+       },
+       {
+        "n": 34
+       },
+       {
+        "n": 38
+       }
+      ],
+      "choices": [
+       {
+        "n": 43
+       },
+       {
+        "n": 44
+       },
+       {
+        "n": 42
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "grow",
+       "step": 4
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 4 more than the one before. 38 + 4 = 42.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0050b",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 2,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "n": 6
+       },
+       {
+        "n": 8
+       },
+       {
+        "n": 10
+       },
+       {
+        "n": 12
+       },
+       {
+        "n": 14
+       }
+      ],
+      "choices": [
+       {
+        "n": 15
+       },
+       {
+        "n": 16
+       },
+       {
+        "n": 14
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "grow",
+       "step": 2
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "Each number is 2 more than the one before. 14 + 2 = 16.",
+      "hint": "How much does it change each time?"
+     },
+     "big": {
+      "row": [
+       {
+        "n": 59
+       },
+       {
+        "n": 54
+       },
+       {
+        "n": 49
+       },
+       {
+        "n": 44
+       },
+       {
+        "n": 39
+       }
+      ],
+      "choices": [
+       {
+        "n": 33
+       },
+       {
+        "n": 36
+       },
+       {
+        "n": 34
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "down",
+       "step": 5
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 5 less than the one before. 39 − 5 = 34.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0050c",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 3,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "green"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "green"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "green"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "heart",
+         "color": "yellow"
+        },
+        {
+         "shape": "heart",
+         "color": "yellow"
+        },
+        {
+         "shape": "star",
+         "color": "green"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats yellow heart, yellow heart and green star. So next comes yellow heart.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 8
+       },
+       {
+        "n": 10
+       },
+       {
+        "n": 16
+       },
+       {
+        "n": 18
+       },
+       {
+        "n": 24
+       },
+       {
+        "n": 26
+       }
+      ],
+      "choices": [
+       {
+        "n": 27
+       },
+       {
+        "n": 32
+       },
+       {
+        "n": 34
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "alternate",
+       "a": 2,
+       "b": 6
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 2, then 6, then 2, then 6. Next it adds 6: 32.",
+      "hint": "How much does it change each time?"
+     }
+    }
+   ],
+   "serial": 50,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0051",
+   "date": "2027-01-29",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Teach the robot",
+   "parts": [
+    {
+     "id": "teach-d-0051a",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 0,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "dog",
+      "sets": [
+       [
+        {
+         "kind": "dog",
+         "color": "yellow"
+        },
+        {
+         "kind": "dog",
+         "color": "yellow"
+        },
+        {
+         "kind": "dog",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "brown"
+        },
+        {
+         "kind": "rabbit",
+         "color": "white"
+        },
+        {
+         "kind": "dog",
+         "color": "white"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "brown"
+        },
+        {
+         "kind": "dog",
+         "color": "white"
+        },
+        {
+         "kind": "dog",
+         "color": "black"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "bird",
+        "color": "orange"
+       },
+       {
+        "kind": "dog",
+        "color": "gray"
+       },
+       {
+        "kind": "bird",
+        "color": "red"
+       },
+       {
+        "kind": "cat",
+        "color": "orange"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        false,
+        true
+       ],
+       [
+        false,
+        true,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is yellow, so {R} thought that matters, and said no to a gray dog.",
+       "This set has a white rabbit in it, so {R} got mixed up and said yes to an orange cat.",
+       "These dogs are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a dog is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its dogs are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for dogs that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "red",
+      "sets": [
+       [
+        {
+         "kind": "cup",
+         "color": "red"
+        },
+        {
+         "kind": "cup",
+         "color": "red"
+        },
+        {
+         "kind": "cup",
+         "color": "red"
+        },
+        {
+         "kind": "cup",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "orange"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "ball",
+        "color": "blue"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "hat",
+        "color": "red"
+       },
+       {
+        "kind": "cat",
+        "color": "brown"
+       },
+       {
+        "kind": "fish",
+        "color": "red"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        false,
+        true,
+        false,
+        true
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       true,
+       false,
+       true
+      ],
+      "lessons": [
+       "Every picture in this set is a cup, so {R} thought that matters, and said no to a red box.",
+       "These red things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has an orange fish in it, so {R} got mixed up and said yes to a blue ball."
+      ],
+      "say": "I'm learning what red means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its red things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for red things that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0051b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 1,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "bird",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "rabbit",
+         "color": "brown"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "cat",
+        "color": "orange"
+       },
+       {
+        "kind": "bird",
+        "color": "green"
+       },
+       {
+        "kind": "cat",
+        "color": "gray"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        true,
+        false,
+        true,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "These birds are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is blue, so {R} thought that matters, and said no to a purple bird.",
+       "This set has a brown rabbit in it, so {R} got mixed up and said yes to an orange cat."
+      ],
+      "say": "I'm learning what a bird is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its birds are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for birds that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "animal",
+      "sets": [
+       [
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "purple"
+        }
+       ],
+       [
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "butterfly",
+         "color": "purple"
+        },
+        {
+         "kind": "butterfly",
+         "color": "blue"
+        },
+        {
+         "kind": "butterfly",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "banana",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "fish",
+        "color": "green"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       },
+       {
+        "kind": "pear",
+        "color": "yellow"
+       },
+       {
+        "kind": "ball",
+        "color": "red"
+       },
+       {
+        "kind": "bird",
+        "color": "red"
+       },
+       {
+        "kind": "cat",
+        "color": "white"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "lessons": [
+       "These animals are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is a butterfly, so {R} thought that matters, and said no to a green fish.",
+       "This set has a yellow banana in it, so {R} got mixed up and said yes to a yellow cup."
+      ],
+      "say": "I'm learning what an animal is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its animals are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for animals that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0051c",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 2,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "fish",
+      "sets": [
+       [
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "green"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "box",
+        "color": "blue"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "box",
+        "color": "brown"
+       },
+       {
+        "kind": "fish",
+        "color": "orange"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        false,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "This set has a red toy plane in it, so {R} got mixed up and said yes to a blue box.",
+       "These fish are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is blue, so {R} thought that matters, and said no to an orange fish."
+      ],
+      "say": "I'm learning what a fish is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its fish are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fish that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "toy",
+      "sets": [
+       [
+        {
+         "kind": "ball",
+         "color": "green"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "cup",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "green"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "car",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "car",
+        "color": "yellow"
+       },
+       {
+        "kind": "ball",
+        "color": "blue"
+       },
+       {
+        "kind": "apple",
+        "color": "yellow"
+       },
+       {
+        "kind": "pear",
+        "color": "green"
+       },
+       {
+        "kind": "ball",
+        "color": "orange"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       true,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "This set has a blue cup in it, so {R} got mixed up and said yes to an orange.",
+       "These toys are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is a toy plane, so {R} thought that matters, and said no to a yellow toy car."
+      ],
+      "say": "I'm learning what a toy is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its toys are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for toys that are different from each other, and nothing that doesn't belong."
+     }
+    }
+   ],
+   "serial": 51,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0052",
+   "date": "2027-01-30",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "What’s the rule?",
+   "parts": [
+    {
+     "id": "teach-d-0052a",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 3,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "square",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "square",
+         "color": "orange"
+        },
+        {
+         "shape": "star",
+         "color": "blue"
+        },
+        {
+         "shape": "circle",
+         "color": "blue"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats orange square, blue star and blue circle. So next comes blue star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 27
+       },
+       {
+        "n": 30
+       },
+       {
+        "n": 33
+       },
+       {
+        "n": 36
+       },
+       {
+        "n": 39
+       }
+      ],
+      "choices": [
+       {
+        "n": 39
+       },
+       {
+        "n": 42
+       },
+       {
+        "n": 41
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "grow",
+       "step": 3
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 3 more than the one before. 39 + 3 = 42.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0052b",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 0,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "triangle",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "orange"
+        },
+        {
+         "shape": "triangle",
+         "color": "orange"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats orange star and orange triangle. So next comes orange triangle.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 3
+       },
+       {
+        "n": 6
+       },
+       {
+        "n": 12
+       },
+       {
+        "n": 24
+       }
+      ],
+      "choices": [
+       {
+        "n": 47
+       },
+       {
+        "n": 48
+       },
+       {
+        "n": 49
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "double"
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is double the one before. 24 + 24 = 48.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0052c",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 1,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "purple"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "square",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "purple"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "purple"
+        },
+        {
+         "shape": "circle",
+         "color": "green"
+        },
+        {
+         "shape": "square",
+         "color": "red"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats purple star, green circle and red square. So next comes green circle.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 8
+       },
+       {
+        "n": 9
+       },
+       {
+        "n": 11
+       },
+       {
+        "n": 12
+       },
+       {
+        "n": 14
+       },
+       {
+        "n": 15
+       }
+      ],
+      "choices": [
+       {
+        "n": 18
+       },
+       {
+        "n": 19
+       },
+       {
+        "n": 17
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "alternate",
+       "a": 1,
+       "b": 2
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 1, then 2, then 1, then 2. Next it adds 2: 17.",
+      "hint": "How much does it change each time?"
+     }
+    }
+   ],
+   "serial": 52,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0053",
+   "date": "2027-01-31",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "teach-d-0053a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 2,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       2,
+       0
+      ],
+      "star": [
+       2,
+       3
+      ],
+      "rocks": [
+       [
+        3,
+        1
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "2",
+       "2",
+       "2"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: down, down, down. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       3,
+       0
+      ],
+      "star": [
+       2,
+       4
+      ],
+      "rocks": [
+       [
+        2,
+        2
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "fewest": true,
+      "best": 7,
+      "solution": [
+       "1",
+       "2",
+       "2",
+       "2",
+       "2",
+       "3",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 7 steps.",
+      "why": "The shortest way is 7 steps, for example right, down, down, down, down, left, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0053b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 3,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "ball",
+      "sets": [
+       [
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "purple"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "orange",
+        "color": "orange"
+       },
+       {
+        "kind": "ball",
+        "color": "red"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        true,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       false
+      ],
+      "lessons": [
+       "Every picture in this set is blue, so {R} thought that matters, and said no to a red ball.",
+       "This set has a purple bird in it, so {R} got mixed up and said yes to an orange.",
+       "These balls are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a ball is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its balls are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for balls that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "round",
+      "sets": [
+       [
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "car",
+        "color": "red"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "butterfly",
+        "color": "blue"
+       },
+       {
+        "kind": "fish",
+        "color": "red"
+       },
+       {
+        "kind": "dog",
+        "color": "white"
+       },
+       {
+        "kind": "apple",
+        "color": "yellow"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "These round things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is a toy, so {R} thought that matters, and said no to a yellow apple.",
+       "This set has a gray cat in it, so {R} got mixed up and said yes to a red toy car."
+      ],
+      "say": "I'm learning what round means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its round things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for round things that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0053c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 0,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "white"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       }
+      ],
+      "choices": [
+       "legs",
+       "color-blue",
+       "legs4"
+      ],
+      "answer": 2,
+      "texts": [
+       "Does it have legs?",
+       "Is it blue?",
+       "Does it have four legs?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Does it have four legs?\" leaves 2 pictures, yes or no. \"Is it blue?\" fits just one picture, and \"Does it have legs?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "fish",
+        "color": "yellow"
+       },
+       {
+        "kind": "apple",
+        "color": "red"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       [
+        "color-yellow",
+        "fruit"
+       ],
+       [
+        "color-yellow",
+        "color-red"
+       ],
+       [
+        "animal",
+        "fruit"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it yellow? Then: is it a fruit?",
+       "Is it yellow? Then: is it red?",
+       "Is it an animal? Then: is it a fruit?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it yellow? Then: is it a fruit?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0053d",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 1,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "triangle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "triangle",
+        "color": "green"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "green"
+       },
+       {
+        "shape": "triangle",
+        "color": "green"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "square",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "triangle",
+         "color": "green"
+        },
+        {
+         "shape": "square",
+         "color": "orange"
+        },
+        {
+         "shape": "circle",
+         "color": "green"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats green triangle, orange square and green circle. So next comes orange square.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "shape": "circle",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "yellow"
+       },
+       {
+        "shape": "triangle",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "triangle",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "pair",
+       "colors": [
+        "yellow",
+        "blue"
+       ],
+       "shapes": [
+        "circle",
+        "star",
+        "triangle"
+       ]
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Two rules at once: the colors go yellow, blue, and the shapes go circle, star, triangle. Next: blue star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     }
+    },
+    {
+     "id": "teach-d-0053e",
+     "label": "Break it into steps",
+     "concept": "steps",
+     "kind": "steps",
+     "robot": 2,
+     "moral": "A big job is easier in small steps, in the right order.",
+     "early": {
+      "job": "sandwich",
+      "shown": [
+       1,
+       0,
+       2
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "labels": {
+       "0": "Get two slices of bread",
+       "1": "Spread jam on one slice",
+       "2": "Put the slices together"
+      },
+      "say": "Let's make a jam sandwich! The steps are mixed up.",
+      "ask": "Tap them in order: first, next, last.",
+      "why": "First: get two slices of bread. Next: spread jam on one slice. Last: put the slices together.",
+      "hint": "What has to happen first, before anything else can?"
+     },
+     "big": {
+      "job": "sandwich",
+      "shown": [
+       2,
+       3,
+       1,
+       0
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "labels": {
+       "0": "Get two slices of bread",
+       "1": "Spread jam on one slice",
+       "2": "Put the slices together",
+       "3": "Eat it!"
+      },
+      "say": "Let's make a jam sandwich! The steps are mixed up.",
+      "ask": "Tap the cards in the order you would do them.",
+      "why": "First: get two slices of bread. Next: spread jam on one slice. Then: put the slices together. Last: eat it.",
+      "hint": "What has to happen first, before anything else can?"
+     }
+    }
+   ],
+   "serial": 53,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0054",
+   "date": "2027-02-01",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Say it clearly",
+   "parts": [
+    {
+     "id": "teach-d-0054a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 3,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       1,
+       1
+      ],
+      "star": [
+       3,
+       2
+      ],
+      "rocks": [
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "1",
+       "1",
+       "2"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: right, right, down. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       1
+      ],
+      "star": [
+       3,
+       0
+      ],
+      "rocks": [
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "fewest": true,
+      "best": 8,
+      "solution": [
+       "1",
+       "2",
+       "2",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 8 steps.",
+      "why": "The shortest way is 8 steps, for example right, down, down, right, right, up, up, up. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0054b",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 0,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       3
+      ],
+      "star": [
+       3,
+       0
+      ],
+      "rocks": [
+       [
+        1,
+        1
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "0",
+       "0",
+       "0"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, up, up. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       4
+      ],
+      "star": [
+       0,
+       0
+      ],
+      "rocks": [
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "fewest": true,
+      "best": 8,
+      "solution": [
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "3",
+       "3",
+       "0"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 8 steps.",
+      "why": "The shortest way is 8 steps, for example right, right, up, up, up, left, left, up. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0054c",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 1,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       3
+      ],
+      "star": [
+       1,
+       2
+      ],
+      "rocks": [
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "0",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       3
+      ],
+      "star": [
+       4,
+       3
+      ],
+      "rocks": [
+       [
+        3,
+        2
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "1",
+       "1",
+       "2",
+       "1",
+       "1",
+       "0"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example right, right, down, right, right, up. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    }
+   ],
+   "serial": 54,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0055",
+   "date": "2027-02-02",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Teach the robot",
+   "parts": [
+    {
+     "id": "teach-d-0055a",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 2,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "fruit",
+      "sets": [
+       [
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        },
+        {
+         "kind": "banana",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "apple",
+         "color": "yellow"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "banana",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "pear",
+         "color": "green"
+        },
+        {
+         "kind": "pear",
+         "color": "green"
+        },
+        {
+         "kind": "pear",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "apple",
+        "color": "red"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "fish",
+        "color": "yellow"
+       },
+       {
+        "kind": "pear",
+        "color": "yellow"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        true,
+        true
+       ],
+       [
+        true,
+        false,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "This set has a yellow ball in it, so {R} got mixed up and said no to a red apple.",
+       "These fruits are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is a pear, so {R} thought that matters, and said no to a red apple."
+      ],
+      "say": "I'm learning what a fruit is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its fruits are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fruits that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "flies",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "green"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "carrot",
+         "color": "orange"
+        },
+        {
+         "kind": "bird",
+         "color": "green"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "dog",
+        "color": "white"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "bird",
+        "color": "orange"
+       },
+       {
+        "kind": "plane",
+        "color": "white"
+       },
+       {
+        "kind": "rabbit",
+        "color": "white"
+       },
+       {
+        "kind": "butterfly",
+        "color": "purple"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        true,
+        true,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       true,
+       true,
+       false,
+       true
+      ],
+      "lessons": [
+       "These things that can fly are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is yellow, so {R} thought that matters, and said no to an orange bird.",
+       "This set has an orange carrot in it, so {R} got mixed up and said yes to a white dog."
+      ],
+      "say": "I'm learning which things can fly. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its things that can fly are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for things that can fly that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0055b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 3,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "red",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "cup",
+         "color": "blue"
+        },
+        {
+         "kind": "box",
+         "color": "red"
+        },
+        {
+         "kind": "cup",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "cup",
+         "color": "red"
+        },
+        {
+         "kind": "box",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "box",
+        "color": "brown"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "apple",
+        "color": "red"
+       },
+       {
+        "kind": "hat",
+        "color": "red"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        false,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       true,
+       true
+      ],
+      "lessons": [
+       "Every picture in this set is an animal, so {R} thought that matters, and said no to a red apple.",
+       "This set has a blue cup in it, so {R} got mixed up and said yes to a brown box.",
+       "These red things are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what red means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its red things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for red things that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "legs4",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "green"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "dog",
+         "color": "gray"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "rabbit",
+         "color": "gray"
+        },
+        {
+         "kind": "rabbit",
+         "color": "gray"
+        },
+        {
+         "kind": "rabbit",
+         "color": "gray"
+        },
+        {
+         "kind": "rabbit",
+         "color": "gray"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "gray"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "dog",
+         "color": "white"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "brown"
+       },
+       {
+        "kind": "rabbit",
+        "color": "brown"
+       },
+       {
+        "kind": "plane",
+        "color": "white"
+       },
+       {
+        "kind": "cat",
+        "color": "white"
+       },
+       {
+        "kind": "bird",
+        "color": "yellow"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        true,
+        true,
+        false,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       true,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "This set has a green bird in it, so {R} got mixed up and said yes to a yellow bird.",
+       "Every picture in this set is a rabbit, so {R} thought that matters, and said no to a brown cat.",
+       "These things with four legs are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning which things have four legs. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its things with four legs are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for things with four legs that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0055c",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 0,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "yellow",
+      "sets": [
+       [
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "banana",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "pear",
+         "color": "green"
+        },
+        {
+         "kind": "butterfly",
+         "color": "yellow"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "cat",
+        "color": "gray"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       },
+       {
+        "kind": "dog",
+        "color": "white"
+       },
+       {
+        "kind": "dog",
+        "color": "yellow"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        true,
+        false,
+        true
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       true,
+       false,
+       true
+      ],
+      "lessons": [
+       "Every picture in this set is a ball, so {R} thought that matters, and said no to a yellow cup.",
+       "These yellow things are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a green pear in it, so {R} got mixed up and said yes to a gray cat."
+      ],
+      "say": "I'm learning what yellow means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its yellow things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for yellow things that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "blue",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "box",
+         "color": "blue"
+        },
+        {
+         "kind": "hat",
+         "color": "blue"
+        },
+        {
+         "kind": "butterfly",
+         "color": "blue"
+        },
+        {
+         "kind": "car",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "blue"
+        },
+        {
+         "kind": "box",
+         "color": "blue"
+        },
+        {
+         "kind": "hat",
+         "color": "blue"
+        },
+        {
+         "kind": "butterfly",
+         "color": "blue"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "cup",
+        "color": "blue"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       },
+       {
+        "kind": "car",
+        "color": "blue"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "narrow",
+       "mixed",
+       "right"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       true,
+       false,
+       true,
+       true
+      ],
+      "lessons": [
+       "Every picture in this set is a bird, so {R} thought that matters, and said no to a blue cup.",
+       "This set has a yellow toy car in it, so {R} got mixed up and said yes to a gray rabbit.",
+       "These blue things are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what blue means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its blue things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for blue things that are different from each other, and nothing that doesn't belong."
+     }
+    }
+   ],
+   "serial": 55,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0056",
+   "date": "2027-02-03",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Ask a good question",
+   "parts": [
+    {
+     "id": "teach-d-0056a",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 1,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "green"
+       },
+       {
+        "kind": "rabbit",
+        "color": "white"
+       },
+       {
+        "kind": "fish",
+        "color": "orange"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       }
+      ],
+      "choices": [
+       "animal",
+       "color-green",
+       "legs4"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it an animal?",
+       "Is it green?",
+       "Does it have four legs?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Does it have four legs?\" leaves 2 pictures, yes or no. \"Is it green?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "dog",
+        "color": "brown"
+       },
+       {
+        "kind": "bird",
+        "color": "yellow"
+       },
+       {
+        "kind": "car",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       [
+        "animal",
+        "legs"
+       ],
+       [
+        "animal",
+        "color-yellow"
+       ],
+       [
+        "color-brown",
+        "color-yellow"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it an animal? Then: does it have legs?",
+       "Is it an animal? Then: is it yellow?",
+       "Is it brown? Then: is it yellow?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it an animal? Then: is it yellow?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0056b",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 2,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "fish",
+        "color": "green"
+       },
+       {
+        "kind": "bird",
+        "color": "yellow"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "dog",
+        "color": "brown"
+       }
+      ],
+      "choices": [
+       "flies",
+       "animal",
+       "color-orange"
+      ],
+      "answer": 0,
+      "texts": [
+       "Can it fly?",
+       "Is it an animal?",
+       "Is it orange?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Can it fly?\" leaves 2 pictures, yes or no. \"Is it orange?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "fish",
+        "color": "blue"
+       },
+       {
+        "kind": "cup",
+        "color": "white"
+       },
+       {
+        "kind": "rabbit",
+        "color": "white"
+       }
+      ],
+      "choices": [
+       [
+        "color-white",
+        "legs"
+       ],
+       [
+        "legs4",
+        "legs"
+       ],
+       [
+        "color-white",
+        "color-blue"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it white? Then: does it have legs?",
+       "Does it have four legs? Then: does it have legs?",
+       "Is it white? Then: is it blue?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it white? Then: does it have legs?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0056c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 3,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "butterfly",
+        "color": "yellow"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "dog",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       "color-yellow",
+       "color-black",
+       "animal"
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it yellow?",
+       "Is it black?",
+       "Is it an animal?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it yellow?\" leaves 2 pictures, yes or no. \"Is it black?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "pear",
+        "color": "yellow"
+       },
+       {
+        "kind": "ball",
+        "color": "orange"
+       },
+       {
+        "kind": "bird",
+        "color": "yellow"
+       },
+       {
+        "kind": "apple",
+        "color": "green"
+       }
+      ],
+      "choices": [
+       [
+        "color-yellow",
+        "fruit"
+       ],
+       [
+        "color-yellow",
+        "round"
+       ],
+       [
+        "animal",
+        "fruit"
+       ]
+      ],
+      "answer": 0,
+      "texts": [
+       "Is it yellow? Then: is it a fruit?",
+       "Is it yellow? Then: is it round?",
+       "Is it an animal? Then: is it a fruit?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it yellow? Then: is it a fruit?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    }
+   ],
+   "serial": 56,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0057",
+   "date": "2027-02-04",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "What’s the rule?",
+   "parts": [
+    {
+     "id": "teach-d-0057a",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 0,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "square",
+        "color": "red"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "square",
+        "color": "red"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "square",
+        "color": "red"
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "orange"
+        },
+        {
+         "shape": "square",
+         "color": "red"
+        },
+        {
+         "shape": "heart",
+         "color": "blue"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats orange star, red square and blue heart. So next comes red square.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 53
+       },
+       {
+        "n": 47
+       },
+       {
+        "n": 41
+       },
+       {
+        "n": 35
+       },
+       {
+        "n": 29
+       }
+      ],
+      "choices": [
+       {
+        "n": 23
+       },
+       {
+        "n": 22
+       },
+       {
+        "n": 30
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "down",
+       "step": 6
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 6 less than the one before. 29 − 6 = 23.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0057b",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 1,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "heart",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       },
+       {
+        "shape": "heart",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "circle",
+        "color": "blue"
+       },
+       {
+        "shape": "circle",
+        "color": "red"
+       },
+       {
+        "shape": "star",
+        "color": "blue"
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "blue"
+        },
+        {
+         "shape": "star",
+         "color": "blue"
+        },
+        {
+         "shape": "heart",
+         "color": "red"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats blue star, blue star and red heart. So next comes blue star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 6
+       },
+       {
+        "n": 10
+       },
+       {
+        "n": 13
+       },
+       {
+        "n": 17
+       },
+       {
+        "n": 20
+       },
+       {
+        "n": 24
+       }
+      ],
+      "choices": [
+       {
+        "n": 25
+       },
+       {
+        "n": 27
+       },
+       {
+        "n": 24
+       }
+      ],
+      "answer": 1,
+      "rule": {
+       "name": "alternate",
+       "a": 4,
+       "b": 3
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "It adds 4, then 3, then 4, then 3. Next it adds 3: 27.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0057c",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 2,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "heart",
+        "color": "green"
+       },
+       {
+        "shape": "star",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "star",
+        "color": "orange"
+       },
+       {
+        "shape": "circle",
+        "color": "red"
+       },
+       {
+        "shape": "circle",
+        "color": "blue"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "star",
+         "color": "orange"
+        },
+        {
+         "shape": "star",
+         "color": "orange"
+        },
+        {
+         "shape": "heart",
+         "color": "green"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats orange star, orange star and green heart. So next comes orange star.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "shape": "square",
+        "color": "blue"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       },
+       {
+        "shape": "triangle",
+        "color": "blue"
+       },
+       {
+        "shape": "square",
+        "color": "yellow"
+       },
+       {
+        "shape": "heart",
+        "color": "blue"
+       },
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "square",
+        "color": "blue"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "heart",
+        "color": "yellow"
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "pair",
+       "colors": [
+        "blue",
+        "yellow"
+       ],
+       "shapes": [
+        "square",
+        "heart",
+        "triangle"
+       ]
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Two rules at once: the colors go blue, yellow, and the shapes go square, heart, triangle. Next: yellow heart.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     }
+    }
+   ],
+   "serial": 57,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0058",
+   "date": "2027-02-05",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Say it clearly",
+   "parts": [
+    {
+     "id": "teach-d-0058a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 3,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       2
+      ],
+      "star": [
+       0,
+       0
+      ],
+      "rocks": [
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "fewest": false,
+      "best": 5,
+      "solution": [
+       "0",
+       "0",
+       "3",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, up, left, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       1,
+       0
+      ],
+      "star": [
+       1,
+       4
+      ],
+      "rocks": [
+       [
+        3,
+        4
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        1
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "2",
+       "3",
+       "2",
+       "2",
+       "1",
+       "2"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example down, left, down, down, right, down. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0058b",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 0,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       1,
+       2
+      ],
+      "star": [
+       3,
+       1
+      ],
+      "rocks": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        3
+       ]
+      ],
+      "fewest": false,
+      "best": 3,
+      "solution": [
+       "1",
+       "0",
+       "1"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: right, up, right. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       2,
+       3
+      ],
+      "star": [
+       1,
+       0
+      ],
+      "rocks": [
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "fewest": true,
+      "best": 6,
+      "solution": [
+       "0",
+       "3",
+       "3",
+       "0",
+       "0",
+       "1"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 6 steps.",
+      "why": "The shortest way is 6 steps, for example up, left, left, up, up, right. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0058c",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 1,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       3,
+       2
+      ],
+      "star": [
+       0,
+       1
+      ],
+      "rocks": [
+       [
+        2,
+        3
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "fewest": false,
+      "best": 4,
+      "solution": [
+       "0",
+       "3",
+       "3",
+       "3"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, left, left, left. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       2,
+       4
+      ],
+      "star": [
+       3,
+       0
+      ],
+      "rocks": [
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "fewest": true,
+      "best": 7,
+      "solution": [
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 7 steps.",
+      "why": "The shortest way is 7 steps, for example right, right, up, up, up, up, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    }
+   ],
+   "serial": 58,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0059",
+   "date": "2027-02-06",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Teach the robot",
+   "parts": [
+    {
+     "id": "teach-d-0059a",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 2,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "cat",
+      "sets": [
+       [
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "black"
+        },
+        {
+         "kind": "cat",
+         "color": "brown"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        }
+       ],
+       [
+        {
+         "kind": "car",
+         "color": "yellow"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "dog",
+        "color": "black"
+       },
+       {
+        "kind": "cup",
+        "color": "blue"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "cat",
+        "color": "white"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "narrow",
+       "right",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        true
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "Every picture in this set is orange, so {R} thought that matters, and said no to a white cat.",
+       "These cats are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a yellow toy car in it, so {R} got mixed up and said yes to a black dog."
+      ],
+      "say": "I'm learning what a cat is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its cats are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for cats that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "fruit",
+      "sets": [
+       [
+        {
+         "kind": "pear",
+         "color": "green"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        },
+        {
+         "kind": "apple",
+         "color": "green"
+        }
+       ],
+       [
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "orange",
+         "color": "orange"
+        },
+        {
+         "kind": "pear",
+         "color": "green"
+        },
+        {
+         "kind": "pear",
+         "color": "yellow"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "box",
+        "color": "blue"
+       },
+       {
+        "kind": "cat",
+        "color": "black"
+       },
+       {
+        "kind": "car",
+        "color": "red"
+       },
+       {
+        "kind": "hat",
+        "color": "red"
+       },
+       {
+        "kind": "banana",
+        "color": "yellow"
+       },
+       {
+        "kind": "apple",
+        "color": "yellow"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "lessons": [
+       "This set has a gray cat in it, so {R} got mixed up and said yes to a blue box.",
+       "Every picture in this set is green, so {R} thought that matters, and said no to a yellow banana.",
+       "These fruits are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a fruit is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its fruits are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fruits that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0059b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 3,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "dog",
+      "sets": [
+       [
+        {
+         "kind": "dog",
+         "color": "black"
+        },
+        {
+         "kind": "dog",
+         "color": "white"
+        },
+        {
+         "kind": "dog",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "gray"
+        },
+        {
+         "kind": "dog",
+         "color": "gray"
+        },
+        {
+         "kind": "dog",
+         "color": "gray"
+        }
+       ],
+       [
+        {
+         "kind": "dog",
+         "color": "yellow"
+        },
+        {
+         "kind": "box",
+         "color": "blue"
+        },
+        {
+         "kind": "dog",
+         "color": "black"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "fish",
+        "color": "yellow"
+       },
+       {
+        "kind": "apple",
+        "color": "red"
+       },
+       {
+        "kind": "car",
+        "color": "red"
+       },
+       {
+        "kind": "dog",
+        "color": "brown"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "narrow",
+       "mixed"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        false,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "These dogs are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is gray, so {R} thought that matters, and said no to a brown dog.",
+       "This set has a blue box in it, so {R} got mixed up and said yes to a yellow fish."
+      ],
+      "say": "I'm learning what a dog is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its dogs are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for dogs that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "red",
+      "sets": [
+       [
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        },
+        {
+         "kind": "box",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        }
+       ],
+       [
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "hat",
+         "color": "red"
+        },
+        {
+         "kind": "box",
+         "color": "red"
+        },
+        {
+         "kind": "apple",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "car",
+        "color": "red"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       },
+       {
+        "kind": "bird",
+        "color": "purple"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "ball",
+        "color": "red"
+       },
+       {
+        "kind": "fish",
+        "color": "red"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "lessons": [
+       "This set has a blue fish in it, so {R} got mixed up and said yes to a yellow cup.",
+       "Every picture in this set is an animal, so {R} thought that matters, and said no to a red toy car.",
+       "These red things are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what red means. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its red things are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for red things that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0059c",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 0,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "bird",
+      "sets": [
+       [
+        {
+         "kind": "bird",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "purple"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "orange"
+        },
+        {
+         "kind": "apple",
+         "color": "yellow"
+        },
+        {
+         "kind": "bird",
+         "color": "purple"
+        }
+       ],
+       [
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "red"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "bird",
+        "color": "blue"
+       },
+       {
+        "kind": "box",
+        "color": "red"
+       },
+       {
+        "kind": "bird",
+        "color": "green"
+       },
+       {
+        "kind": "cup",
+        "color": "yellow"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "mixed",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        false,
+        true,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "These birds are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a yellow apple in it, so {R} got mixed up and said yes to a red box.",
+       "Every picture in this set is red, so {R} thought that matters, and said no to a blue bird."
+      ],
+      "say": "I'm learning what a bird is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its birds are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for birds that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "animal",
+      "sets": [
+       [
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "box",
+         "color": "blue"
+        },
+        {
+         "kind": "bird",
+         "color": "green"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "fish",
+         "color": "green"
+        },
+        {
+         "kind": "bird",
+         "color": "green"
+        },
+        {
+         "kind": "bird",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "cat",
+         "color": "orange"
+        },
+        {
+         "kind": "cat",
+         "color": "white"
+        },
+        {
+         "kind": "cat",
+         "color": "black"
+        },
+        {
+         "kind": "cat",
+         "color": "gray"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "hat",
+        "color": "black"
+       },
+       {
+        "kind": "cat",
+        "color": "brown"
+       },
+       {
+        "kind": "plane",
+        "color": "red"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "rabbit",
+        "color": "gray"
+       }
+      ],
+      "answer": 1,
+      "kinds": [
+       "mixed",
+       "right",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ],
+       [
+        true,
+        false,
+        true,
+        false,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       false,
+       true,
+       false,
+       false,
+       true
+      ],
+      "lessons": [
+       "This set has a blue box in it, so {R} got mixed up and said yes to a black hat.",
+       "These animals are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "Every picture in this set is a cat, so {R} thought that matters, and said no to an orange butterfly."
+      ],
+      "say": "I'm learning what an animal is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 2 is best. Its animals are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for animals that are different from each other, and nothing that doesn't belong."
+     }
+    }
+   ],
+   "serial": 59,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "teach-d-0060",
+   "date": "2027-02-07",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "teach-d-0060a",
+     "label": "Say it clearly",
+     "concept": "path",
+     "kind": "path",
+     "robot": 1,
+     "moral": "{R} does exactly what you say, so say it clearly.",
+     "early": {
+      "size": 4,
+      "start": [
+       0,
+       3
+      ],
+      "star": [
+       2,
+       0
+      ],
+      "rocks": [
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "fewest": false,
+      "best": 5,
+      "solution": [
+       "0",
+       "1",
+       "0",
+       "0",
+       "1"
+      ],
+      "say": "Help me get to the star! Tap the arrows, then tap Go.",
+      "ask": "Which way should {R} go?",
+      "why": "One way that works: up, right, up, up, right. {R} goes exactly where you say, one square for each arrow.",
+      "hint": "Count the squares to the star, and go around the rocks."
+     },
+     "big": {
+      "size": 5,
+      "start": [
+       0,
+       2
+      ],
+      "star": [
+       2,
+       1
+      ],
+      "rocks": [
+       [
+        4,
+        3
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "fewest": true,
+      "best": 7,
+      "solution": [
+       "1",
+       "2",
+       "1",
+       "1",
+       "0",
+       "0",
+       "3"
+      ],
+      "say": "Get me to the star in the fewest steps! Tap the arrows, then tap Go.",
+      "ask": "What is the shortest way? It takes 7 steps.",
+      "why": "The shortest way is 7 steps, for example right, down, right, right, up, up, left. The rocks are in the way, so {R} has to go around.",
+      "hint": "Go around the rocks, and count every step. Any extra step is too many."
+     }
+    },
+    {
+     "id": "teach-d-0060b",
+     "label": "Teach the robot",
+     "concept": "teach",
+     "kind": "teach",
+     "robot": 2,
+     "moral": "Robots learn from examples. Different examples teach them better.",
+     "early": {
+      "concept": "fish",
+      "sets": [
+       [
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "blue"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "blue"
+        },
+        {
+         "kind": "fish",
+         "color": "red"
+        },
+        {
+         "kind": "bird",
+         "color": "purple"
+        }
+       ],
+       [
+        {
+         "kind": "fish",
+         "color": "green"
+        },
+        {
+         "kind": "fish",
+         "color": "green"
+        },
+        {
+         "kind": "fish",
+         "color": "green"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "box",
+        "color": "blue"
+       },
+       {
+        "kind": "dog",
+        "color": "black"
+       },
+       {
+        "kind": "fish",
+        "color": "orange"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       }
+      ],
+      "answer": 0,
+      "kinds": [
+       "right",
+       "mixed",
+       "narrow"
+      ],
+      "sorts": [
+       [
+        false,
+        false,
+        true,
+        false
+       ],
+       [
+        false,
+        true,
+        true,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       false,
+       false,
+       true,
+       false
+      ],
+      "lessons": [
+       "These fish are different from each other, so {R} learned what really matters. Every new picture was sorted right.",
+       "This set has a purple bird in it, so {R} got mixed up and said yes to a black dog.",
+       "Every picture in this set is green, so {R} thought that matters, and said no to an orange fish."
+      ],
+      "say": "I'm learning what a fish is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 1 is best. Its fish are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for fish that are different from each other, and nothing that doesn't belong."
+     },
+     "big": {
+      "concept": "toy",
+      "sets": [
+       [
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "fish",
+         "color": "yellow"
+        },
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "car",
+         "color": "yellow"
+        }
+       ],
+       [
+        {
+         "kind": "ball",
+         "color": "yellow"
+        },
+        {
+         "kind": "ball",
+         "color": "red"
+        },
+        {
+         "kind": "ball",
+         "color": "green"
+        },
+        {
+         "kind": "ball",
+         "color": "orange"
+        }
+       ],
+       [
+        {
+         "kind": "car",
+         "color": "blue"
+        },
+        {
+         "kind": "plane",
+         "color": "red"
+        },
+        {
+         "kind": "plane",
+         "color": "white"
+        },
+        {
+         "kind": "car",
+         "color": "yellow"
+        }
+       ]
+      ],
+      "test": [
+       {
+        "kind": "car",
+        "color": "red"
+       },
+       {
+        "kind": "car",
+        "color": "green"
+       },
+       {
+        "kind": "plane",
+        "color": "blue"
+       },
+       {
+        "kind": "dog",
+        "color": "black"
+       },
+       {
+        "kind": "dog",
+        "color": "white"
+       },
+       {
+        "kind": "pear",
+        "color": "green"
+       }
+      ],
+      "answer": 2,
+      "kinds": [
+       "mixed",
+       "narrow",
+       "right"
+      ],
+      "sorts": [
+       [
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+       ],
+       [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ],
+       [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+       ]
+      ],
+      "truth": [
+       true,
+       true,
+       true,
+       false,
+       false,
+       false
+      ],
+      "lessons": [
+       "This set has a yellow fish in it, so {R} got mixed up and said yes to a green pear.",
+       "Every picture in this set is a ball, so {R} thought that matters, and said no to a red toy car.",
+       "These toys are different from each other, so {R} learned what really matters. Every new picture was sorted right."
+      ],
+      "say": "I'm learning what a toy is. Which pictures should I learn from?",
+      "ask": "Pick the best set to teach {R}.",
+      "why": "Set 3 is best. Its toys are different in other ways, so {R} learned the one thing that matters.",
+      "hint": "Look for toys that are different from each other, and nothing that doesn't belong."
+     }
+    },
+    {
+     "id": "teach-d-0060c",
+     "label": "Ask a good question",
+     "concept": "ask",
+     "kind": "ask",
+     "robot": 3,
+     "moral": "A good question cuts the choices in half.",
+     "early": {
+      "pictures": [
+       {
+        "kind": "rabbit",
+        "color": "white"
+       },
+       {
+        "kind": "butterfly",
+        "color": "orange"
+       },
+       {
+        "kind": "dog",
+        "color": "white"
+       },
+       {
+        "kind": "bird",
+        "color": "red"
+       }
+      ],
+      "choices": [
+       "color-red",
+       "animal",
+       "color-white"
+      ],
+      "answer": 2,
+      "texts": [
+       "Is it red?",
+       "Is it an animal?",
+       "Is it white?"
+      ],
+      "say": "I’m thinking of one of these pictures. Which question helps you find it?",
+      "ask": "Which question helps most?",
+      "why": "\"Is it white?\" leaves 2 pictures, yes or no. \"Is it red?\" fits just one picture, and \"Is it an animal?\" fits them all.",
+      "hint": "The best question gets a yes from half the pictures."
+     },
+     "big": {
+      "pictures": [
+       {
+        "kind": "plane",
+        "color": "red"
+       },
+       {
+        "kind": "ball",
+        "color": "green"
+       },
+       {
+        "kind": "carrot",
+        "color": "orange"
+       },
+       {
+        "kind": "bird",
+        "color": "orange"
+       }
+      ],
+      "choices": [
+       [
+        "color-orange",
+        "toy"
+       ],
+       [
+        "color-orange",
+        "flies"
+       ],
+       [
+        "legs",
+        "flies"
+       ]
+      ],
+      "answer": 1,
+      "texts": [
+       "Is it orange? Then: is it a toy?",
+       "Is it orange? Then: can it fly?",
+       "Does it have legs? Then: can it fly?"
+      ],
+      "say": "I’m thinking of one of these. You can ask two yes-or-no questions. Which two always find it?",
+      "ask": "Which two questions should you ask?",
+      "why": "\"Is it orange? Then: can it fly?\" Each picture gives different answers, so two questions always find it. With the others, two pictures can give the same answers.",
+      "hint": "Each question should split the pictures in half, and in a different way."
+     }
+    },
+    {
+     "id": "teach-d-0060d",
+     "label": "What’s the rule?",
+     "concept": "rule",
+     "kind": "rule",
+     "robot": 0,
+     "moral": "Robots find patterns. You can too: look for what repeats or grows.",
+     "early": {
+      "row": [
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "circle",
+        "color": "orange"
+       },
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "circle",
+        "color": "orange"
+       },
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       }
+      ],
+      "choices": [
+       {
+        "shape": "triangle",
+        "color": "yellow"
+       },
+       {
+        "shape": "star",
+        "color": "red"
+       },
+       {
+        "shape": "circle",
+        "color": "orange"
+       }
+      ],
+      "answer": 0,
+      "rule": {
+       "name": "repeat",
+       "unit": [
+        {
+         "shape": "triangle",
+         "color": "yellow"
+        },
+        {
+         "shape": "triangle",
+         "color": "yellow"
+        },
+        {
+         "shape": "circle",
+         "color": "orange"
+        }
+       ]
+      },
+      "say": "I made a row with a pattern. What comes next?",
+      "ask": "What comes next?",
+      "why": "The row repeats yellow triangle, yellow triangle and orange circle. So next comes yellow triangle.",
+      "hint": "Say the row out loud. Listen for the part that repeats."
+     },
+     "big": {
+      "row": [
+       {
+        "n": 25
+       },
+       {
+        "n": 34
+       },
+       {
+        "n": 43
+       },
+       {
+        "n": 52
+       },
+       {
+        "n": 61
+       }
+      ],
+      "choices": [
+       {
+        "n": 71
+       },
+       {
+        "n": 62
+       },
+       {
+        "n": 70
+       }
+      ],
+      "answer": 2,
+      "rule": {
+       "name": "grow",
+       "step": 9
+      },
+      "say": "I made this row with a secret rule. Can you find my rule?",
+      "ask": "What comes next?",
+      "why": "Each number is 9 more than the one before. 61 + 9 = 70.",
+      "hint": "How much does it change each time?"
+     }
+    },
+    {
+     "id": "teach-d-0060e",
+     "label": "Break it into steps",
+     "concept": "steps",
+     "kind": "steps",
+     "robot": 1,
+     "moral": "A big job is easier in small steps, in the right order.",
+     "early": {
+      "job": "cookies",
+      "shown": [
+       2,
+       1,
+       4
+      ],
+      "answer": [
+       1,
+       2,
+       4
+      ],
+      "labels": {
+       "1": "Shape the cookies",
+       "2": "Bake them in the oven",
+       "4": "Eat a cookie!"
+      },
+      "say": "Let's bake cookies with a grown-up! The steps are mixed up.",
+      "ask": "Tap them in order: first, next, last.",
+      "why": "First: shape the cookies. Next: bake them in the oven. Last: eat a cookie.",
+      "hint": "What has to happen first, before anything else can?"
+     },
+     "big": {
+      "job": "cookies",
+      "shown": [
+       0,
+       3,
+       1,
+       2,
+       4
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "labels": {
+       "0": "Mix the dough",
+       "1": "Shape the cookies",
+       "2": "Bake them in the oven",
+       "3": "Let them cool",
+       "4": "Eat a cookie!"
+      },
+      "say": "Let's bake cookies with a grown-up! The steps are mixed up.",
+      "ask": "Tap the cards in the order you would do them.",
+      "why": "First: mix the dough. Next: shape the cookies. Then: bake them in the oven. Then: let them cool. Last: eat a cookie.",
+      "hint": "What has to happen first, before anything else can?"
+     }
+    }
+   ],
+   "serial": 60,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [

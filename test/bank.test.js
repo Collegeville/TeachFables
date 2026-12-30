@@ -144,3 +144,13 @@ test('extending the bank never changes a puzzle that already exists', { skip: !e
 test('the vendored core matches its VERSION', () => {
   assert.equal(Fables.VERSION, readFileSync(join(ROOT, 'fables-core', 'VERSION'), 'utf8').trim());
 });
+
+test('the board draws the way walked in order, one arrow for each step (issue #9)', () => {
+  const Boards = require('../art/boards.js');
+  const p = { size: 4, start: [3, 2], star: [0, 3], rocks: [[2, 2]] };
+  const heads = (prog) => [...Boards.gridSvg(p, { path: Boards.run(p, prog).trail }).matchAll(/teach-route-head" transform="[^"]*rotate\((\d+)\)/g)].map((m) => Number(m[1]) / 90);
+  assert.deepEqual(heads(['2', '3', '3', '3']), [2, 3, 3, 3]);
+  assert.deepEqual(heads(['0', '3', '1']), [0, 3, 1], 'doubling back still shows every step');
+  assert.deepEqual(heads(['3']), [], 'a bump is not a step');
+  assert.equal(Boards.routeWords(['2', '3', '3', '3']), 'down, left, left, left');
+});

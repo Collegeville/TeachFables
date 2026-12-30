@@ -61,13 +61,31 @@
     return null;
   }
 
-  // The board as an SVG. at: [x, y, dir] for the robot; path: squares to dot (a trail or a route).
+  // The arrows in words: "down, left, left".
+  const routeWords = (prog) => prog.map((c) => DIR_WORD[Number(c)]).join(', ');
+
+  // The way walked, as a line with an arrowhead on every step, so the order and direction show even
+  // where the way doubles back beside itself (issue #9).
+  function routeSvg(trail, C) {
+    let s = '';
+    for (let i = 1; i < trail.length; i++) {
+      const [x0, y0] = trail[i - 1];
+      const [x1, y1, dir] = trail[i];
+      if (x0 === x1 && y0 === y1) continue; // a bump: no step taken
+      const [ax, ay, bx, by] = [x0, y0, x1, y1].map((v) => v * C + C / 2);
+      s += `<path class="teach-route" d="M${ax} ${ay} L${bx} ${by}" stroke="#e4572e" stroke-width="4" stroke-linecap="round"/>`;
+      s += `<path class="teach-route-head" transform="translate(${(ax + bx) / 2} ${(ay + by) / 2}) rotate(${dir * 90})" d="M0 -7 L6.5 4 L-6.5 4 Z" fill="#e4572e"/>`;
+    }
+    return s;
+  }
+
+  // The board as an SVG. at: [x, y, dir] for the robot; path: the squares walked, in order (a trail or a route).
   function gridSvg(p, { at = [...p.start, 0], path = [], color = '#5ec2c6', label } = {}) {
     const C = 40;
     const n = p.size;
     let s = `<rect width="${n * C}" height="${n * C}" rx="10" fill="#e3f4ee"/>`;
     for (let i = 1; i < n; i++) s += `<path d="M${i * C} 4 V${n * C - 4} M4 ${i * C} H${n * C - 4}" stroke="#bcd9cf" stroke-width="2"/>`;
-    for (const [x, y] of path) s += `<circle cx="${x * C + 20}" cy="${y * C + 20}" r="5" fill="#ff7a59" opacity="0.75"/>`;
+    s += routeSvg(path, C);
     for (const [x, y] of p.rocks) s += ROCK(x * C + 2, y * C + 2, 36);
     s += STAR(p.star[0] * C + 3, p.star[1] * C + 3, 34);
     s += BOT(at[0] * C + 2, at[1] * C + 2, 36, at[2], color);
@@ -108,5 +126,5 @@
     return `<svg class="teach-token" viewBox="0 0 40 40" role="img" aria-label="${t.n}"><text x="20" y="29" text-anchor="middle" font-family="ui-rounded, 'Arial Rounded MT Bold', system-ui, sans-serif" font-weight="700" font-size="${String(t.n).length > 2 ? 17 : 24}" fill="currentColor">${t.n}</text></svg>`;
   }
 
-  return { DIRS, DIR_WORD, run, reaches, shortest, gridSvg, ARROW_SVG, SHAPES, SHAPE_COLORS, tokenSvg, tokenName };
+  return { DIRS, DIR_WORD, routeWords, run, reaches, shortest, gridSvg, ARROW_SVG, SHAPES, SHAPE_COLORS, tokenSvg, tokenName };
 });
